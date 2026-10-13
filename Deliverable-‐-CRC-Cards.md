@@ -23,19 +23,23 @@ Collaborators:
 
 
 ## LotteryDrawService
-Runs the draw after registration closes, selects eligible winners, and updates their waitlist entries.
+
 
 Responsibilities: 
-
+- Start the lottery draw after registration closes.
+- Get eligible entrants from the waitlist and select winners from the eligible entrants.
+- Update the draw results.
+- Create the result notification.
 
 Collaborators:
-
-
-
+- Lottery 
+- WaitingList 
+- WaitlistEntry 
+- Notification 
 
 
 ## WaitingList
-Represents the entrants who have joined a particular lottery. It manages joining, leaving, and retrieving the list of entrants.
+
 
 Responsibilities: 
 
