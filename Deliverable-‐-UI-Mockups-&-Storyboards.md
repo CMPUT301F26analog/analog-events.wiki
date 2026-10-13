@@ -7,4 +7,4 @@
 ## Role 3: Entrant screens and storyboards
 
 ## Role 4: Owner/Admin screens and storyboards
-<img width="2388" height="2130" alt="Campsite App - Storyboard - Owner_Admin" src="https://github.com/user-attachments/assets/f1246f09-216f-4c89-b843-5a064e487a86" />
+<img width="800" height="600" alt="Campsite App - Storyboard - Owner_Admin" src="https://github.com/user-attachments/assets/f1246f09-216f-4c89-b843-5a064e487a86" />
