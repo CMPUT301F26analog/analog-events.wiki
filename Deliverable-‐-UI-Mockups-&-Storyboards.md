@@ -1,6 +1,6 @@
 # Campsite UI Style Markup
 
-<img width="3414" height="5755" alt="Campsite App - Style" src="https://github.com/user-attachments/assets/93a48dfd-984b-46d1-8860-896e072fabed" />
+<img width="600" height="800" alt="Campsite App - Style" src="https://github.com/user-attachments/assets/93a48dfd-984b-46d1-8860-896e072fabed" />
 
 # Entrant, Campsite Owner, and Admin Storyboards
 
