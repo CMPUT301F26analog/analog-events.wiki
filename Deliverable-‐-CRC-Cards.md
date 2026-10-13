@@ -21,7 +21,6 @@ Collaborators:
 - LotteryDrawService
 
 
-
 ## LotteryDrawService
 
 
@@ -44,34 +43,38 @@ Collaborators:
 Responsibilities: 
 - Keeps the list of people waiting for a campsite.
 - Adds people when they join and removes them when they leave.
-- Stops new people from joining the list 
-- Shows the list to the autorized people
+- Stops new people from joining the list.
+- Shows the list to the authorized people.
 
 Collaborators:
 
-
-
+- Profile
+- WaitlistEntry
+- Lottery
 
 
 ## WaitlistEntry
-Represents one entrant’s place in one lottery’s waitlist. It records when they joined and their status or draw outcome.
+
 
 Responsibilities: 
-
+- Represents one person’s entry in one lottery’s waitlist.
+- Keeps track of one person's entry (when they joined and whether they are still waiting, won, lost, or left).
 
 Collaborators:
-
-
-
+- WaitingList
+- Lottery 
+- Profile
 
 
 ## Notification
-Represents a message for an entrant, such as a lottery result or reservation update. It stores the message, recipient, time, and delivery status.
+
 
 Responsibilities: 
-
+- Represents a message sent to an entrant.
+- Stores the details of the message sent (who receives it, what it says, and whether it was delivered or read).
 
 Collaborators:
-
-
+- LotteryDrawService 
+- Profile 
+- Reservation 
 
