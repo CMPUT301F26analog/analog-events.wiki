@@ -8,15 +8,18 @@ This page presents our initial object-oriented analysis of the application. It i
 
 
 ## Lottery
-Represents a campsite lottery and stores its dates, winner limit, and status. It tracks when registration closes and coordinates the draw.
+
 
 Responsibilities: 
-
+- Store the lottery’s campsites, registration and booking periods, winner count, optional waitlist capacity, and status.
+- Coordinate with the draw process when registration ends.
+- Keep track of whether registration is open or closed.
 
 Collaborators:
+- Campsite
+- WaitingList
+- LotteryDrawService
 
-
-Related stories:
 
 
 ## LotteryDrawService
@@ -28,7 +31,7 @@ Responsibilities:
 Collaborators:
 
 
-Related stories:
+
 
 
 ## WaitingList
@@ -40,7 +43,7 @@ Responsibilities:
 Collaborators:
 
 
-Related stories:
+
 
 
 ## WaitlistEntry
@@ -52,7 +55,7 @@ Responsibilities:
 Collaborators:
 
 
-Related stories:
+
 
 
 ## Notification
@@ -64,4 +67,4 @@ Responsibilities:
 Collaborators:
 
 
-Related stories:
+
