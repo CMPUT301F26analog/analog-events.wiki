@@ -42,7 +42,10 @@ Collaborators:
 
 
 Responsibilities: 
-
+- Keeps the list of people waiting for a campsite.
+- Adds people when they join and removes them when they leave.
+- Stops new people from joining the list 
+- Shows the list to the autorized people
 
 Collaborators:
 
