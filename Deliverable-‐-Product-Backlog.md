@@ -79,9 +79,6 @@ All medium. The app still works for entrants and owners without them, but bad co
 
 For Part 3 we're focusing on the main stuff an entrant needs, so getting identified by their device, searching and browsing campsites, seeing the details, joining or leaving a waiting list, and managing their profile. Things like notifications, reservations, QR scanning and the admin tools are pushed to Part 4, since most of them need the owner side lottery draw to be done first.
 
-## AI use
-
-Anthropic, Claude, “Risk notes”, 2026-10-10. I gave Claude rough notes off the top of my head, and it added the user story numbers and helped structure and reword the risk notes section. Claude also helped format the page into GitHub Markdown, like the tables and headings.
 
 ---
 Role 2: Campsite-owner user stories + remaining admin stories
