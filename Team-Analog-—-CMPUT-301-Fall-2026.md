@@ -1,41 +1,45 @@
-Welcome to the official GitHub Wiki for Team Analog!
+Welcome to the official GitHub Wiki for **Team Analog**!
 
-This Wiki contains our project documentation, including the product backlog, UI mockups, storyboards, CRC cards, and future project deliverables.
+This Wiki serves as the central hub for our project documentation, including the product backlog, UI mockups, storyboards, CRC cards, and future deliverables.
 
 ## Team Members
 
-| Name | GitHub Username | Assigned Role |
-|---|---|---|
-| Member 1 | @username | Role 1 - Entrant Backlog |
-| Member 2 | @username | Role 2 - Owner/Admin Backlog |
-| Member 3 | @username | Role 3 - Entrant UI & Storyboards |
-| Member 4 | @username | Role 4 - Owner/Admin UI & Storyboards |
-| Krish Pandya | @username | Role 5 - Domain CRC Cards |
-| Member 6 | @username | Role 6 - Workflow CRC Cards |
+| Name | GitHub Username | CCID | Email |
+|---|---|---|---|
+| Eliza Lazar | [elizalazar](https://github.com/elizalazar) | elazar1 | elazar1@ualberta.ca |
+| Anahita Houshyar | [ahoushya-ops](https://github.com/ahoushya-ops) | ahoushya | — |
+| Riley Whitford | [rjwonderchild](https://github.com/rjwonderchild) | whitfor1 | — |
+| Akshat Singh Chana | [cSingh8764](https://github.com/cSingh8764) | — | akshatsi@ualberta.ca |
+| Yash Rawat | [yash-r379](https://github.com/yash-r379) | — | yrawat@ualberta.ca |
+| Krish Pandya | [Krish13706](https://github.com/Krish13706) | pandya3 | pandya3@ualberta.ca |
 
 ## Project Overview
 
-Our project is a Campsite Reservation System for Android.
+Our project focuses on developing an Android-based **Campsite Reservation System**.
 
-The application aims to make campsite reservations fairer and more accessible through a lottery-based waiting list system.
+The application aims to provide a fair and accessible campsite reservation process using a lottery-based waiting list system.
 
-The app will support entrants, campsite owners, and administrators.
+The system will support different user roles, including entrants, campsite owners, and administrators.
 
 ## Project Deliverables
 
 ### Project Part 2 — Preparation
 
+The following deliverables outline our initial planning and design:
+
 1. [Product Backlog](https://github.com/CMPUT301F26analog/analog-events/wiki/Deliverable-%E2%80%90-Product-Backlog)
+
 2. [UI Mockups & Storyboards](https://github.com/CMPUT301F26analog/analog-events/wiki/Deliverable-%E2%80%90-UI-Mockups-%26-Storyboards)
+
 3. [CRC Cards](https://github.com/CMPUT301F26analog/analog-events/wiki/Deliverable-%E2%80%90-CRC-Cards)
 
 ### Future Deliverables
 
-Additional documentation will be linked here as the project progresses.
+Additional project documentation and deliverables will be added as development progresses.
 
 ## Sprint Meetings
 
-Meeting notes and progress updates will be documented here.
+Meeting notes, task discussions, TA feedback, and progress updates will be documented here throughout the project.
 
 ## Useful Links
 
@@ -43,3 +47,7 @@ Meeting notes and progress updates will be documented here.
 - [GitHub Issues](https://github.com/CMPUT301F26analog/analog-events/issues)
 - [Project Problem Description](https://ualberta-cmput301.github.io/projects/project_problem_descr.html)
 - [Project Part 2 Instructions](https://ualberta-cmput301.github.io/projects/project_part2.html)
+
+---
+
+*Maintained by Team Analog — CMPUT 301, Fall 2026.*
