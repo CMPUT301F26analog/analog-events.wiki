@@ -7,8 +7,8 @@ This Wiki serves as the central hub for our project documentation, including the
 | Name | GitHub Username | CCID | Email |
 |---|---|---|---|
 | Eliza Lazar | [elizalazar](https://github.com/elizalazar) | elazar1 | elazar1@ualberta.ca |
-| Anahita Houshyar | [ahoushya-ops](https://github.com/ahoushya-ops) | ahoushya | ahoushya@ualberta.ca* |
-| Riley Whitford | [rjwonderchild](https://github.com/rjwonderchild) | whitfor1 | whitfor1@ualberta.ca* |
+| Anahita Houshyar | [ahoushya-ops](https://github.com/ahoushya-ops) | ahoushya | ahoushya@ualberta.ca |
+| Riley Whitford | [rjwonderchild](https://github.com/rjwonderchild) | whitfor1 | whitfor1@ualberta.ca |
 | Akshat Singh Chana | [cSingh8764](https://github.com/cSingh8764) | akshatsi | akshatsi@ualberta.ca |
 | Yash Rawat | [yash-r379](https://github.com/yash-r379) | yrawat | yrawat@ualberta.ca |
 | Krish Pandya | [Krish13706](https://github.com/Krish13706) | pandya3 | pandya3@ualberta.ca |
