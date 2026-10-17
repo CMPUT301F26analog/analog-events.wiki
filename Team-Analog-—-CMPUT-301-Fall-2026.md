@@ -13,8 +13,6 @@ This Wiki serves as the central hub for our project documentation, including the
 | Yash Rawat | [yash-r379](https://github.com/yash-r379) | yrawat | yrawat@ualberta.ca |
 | Krish Pandya | [Krish13706](https://github.com/Krish13706) | pandya3 | pandya3@ualberta.ca |
 
-*Email addresses inferred from CCIDs; pending confirmation.
-
 ## Project Overview
 
 Our project focuses on developing an Android-based **Campsite Reservation System**.
