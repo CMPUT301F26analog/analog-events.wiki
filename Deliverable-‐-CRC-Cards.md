@@ -58,6 +58,24 @@ Collaborators:
 - Notification
 - CampsiteOwner
 
+## AvailabilitySchedule
+
+Responsibilities:
+
+-Campsite owners can decide what days to list their campsite available for and be able to modify them.
+-Entrants who win the lottery can select the dates based on campsite availability.
+-Model needs to keep track of dates that are already blocked with booking. (Assuming one reservation per campsite per night.)
+-Owners can view the dates their campsite is booked for.
+-The Model should prevent two reservations from booking the same campsite for overlapping dates resulting in conflicts. (Check-in and check-out dates should be considered separately, as another entrant may be able to check in on the same day the previous entrant checks out. This needs to be confirmed with the TA.)
+
+Collaborators:
+
+- Campsite
+- Reservation
+- CampsiteOwner
+
+
+
 Role 6: Workflow classes (Lottery, WaitingList, Notification, etc.)
 
 This page presents our initial object-oriented analysis of the application. It identifies the main classes, their responsibilities, and how they work together to support the app’s requirements.
