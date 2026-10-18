@@ -32,9 +32,9 @@
 | US 01.07.03 | As an entrant, I want to update my personal information, such as name, email, and phone number, on my profile. | 2 | Medium | Yes |
 | US 01.08.01 | As an entrant, I want to delete my profile. | 3 | Medium | Yes |
 | US 01.09.01 | As an entrant, I want to be identified by my device, so that I do not have to use a username and password. | 3 | High | Yes |
-| US 01.10.01 | As an entrant, I want to opt out of receiving notifications. | 2 | Low | No |
+| US 01.10.01 | As an entrant, I want to opt out of receiving notifications. | 2 | Low | Yes |
 | US 01.11.01 | As an entrant, I want to see the app policy and guidelines. | 1 | Low | No |
-| US 01.12.01 | As an entrant, I want to view campsite details by scanning the promotional QR code. | 5 | Medium | No |
+| US 01.12.01 | As an entrant, I want to view campsite details by scanning the promotional QR code. | 5 | Medium | Yes |
 | US 01.13.01 | As an entrant, I want to give a rating for a campsite. | 3 | Low | No |
 
 ## Campsite Owner
@@ -45,15 +45,15 @@
 | US 02.01.02 | As a campsite owner, I want to provide campsite details including name, location, description (amenities), maximum occupancy, map location, optional image, and tags. | 5 | High | Yes |
 | US 02.01.03 | As a campsite owner, I want to update details about my campsite. | 2 | Low | Yes |
 | US 02.01.04 | As a campsite owner, I want to view details of my campsite. | 2 | Medium | Yes |
-| US 02.02.01 | As a campsite owner, I want the system to generate a unique QR code that links to the campsite details. | 3 | Medium | No |
+| US 02.02.01 | As a campsite owner, I want the system to generate a unique QR code that links to the campsite details. | 3 | Medium | Yes |
 | US 02.03.01 | As a campsite owner, I want to view a list of my campsites. | 2 | Medium | Yes |
 | US 02.04.01 | As a campsite owner, I want to list my campsite in a lottery for a certain period. | 5 | High | Yes |
 | US 02.04.02 | As a campsite owner, I want be able to list multiple campsites in a lottery for a certain period. | 5 | Medium | No |
 | US 02.04.03 | As a campsite owner, I want to set a registration period. | 2 | Medium | Yes |
 | US 02.04.04 | As a campsite owner, I want to set a booking period. | 2 | Medium | Yes |
 | US 02.04.05 | As a campsite owner, I want to set the number of lottery winners. | 1 | Medium | Yes |
-| US 02.04.06 | As a campsite owner, I want to update my campsite lottery listing. | 3 | Low | No |
-| US 02.04.07 | As a campsite owner, I want to optionally set a capacity for my lottery waitlist. | 2 | Low | No |
+| US 02.04.06 | As a campsite owner, I want to update my campsite lottery listing. | 3 | Low | Yes |
+| US 02.04.07 | As a campsite owner, I want to optionally set a capacity for my lottery waitlist. | 2 | Low | Yes |
 | US 02.05.01 | As a campsite owner, I want the system to automatically draw winners after the registration period ends. | 8 | High | No |
 | US 02.06.01 | As a campsite owner, I want to view the currently booked dates for my campsite. | 3 | Medium | No |
 | US 02.07.01 | As a campsite owner, I want to view a list of active reservations. | 2 | Low | No |
@@ -70,11 +70,11 @@
 
 | ID | User Story | Points | Risk | Halfway |
 |---|---|---|---|---|
-| US 03.01.01 | As an admin, I want to remove registered campsites. | 3 | Medium | No |
-| US 03.02.01 | As an admin, I want to remove profiles. | 3 | Medium | No |
-| US 03.03.01 | As an admin, I want to remove images. | 3 | Medium | No |
-| US 03.04.01 | As an admin, I want to browse campsites. | 2 | Medium | No |
-| US 03.05.01 | As an admin, I want to browse profiles. | 2 | Medium | No |
+| US 03.01.01 | As an admin, I want to remove registered campsites. | 3 | Medium | Yes |
+| US 03.02.01 | As an admin, I want to remove profiles. | 3 | Medium | Yes |
+| US 03.03.01 | As an admin, I want to remove images. | 3 | Medium | Yes |
+| US 03.04.01 | As an admin, I want to browse campsites. | 2 | Medium | Yes |
+| US 03.05.01 | As an admin, I want to browse profiles. | 2 | Medium | Yes |
 | US 03.06.01 | As an admin, I want to browse uploaded images so I can remove them if necessary. | 3 | Low | No |
 | US 03.07.01 | As an admin, I want to remove campsite owners that violate app policy. | 3 | Medium | No |
 | US 03.08.01 | As an admin, I want to review logs of all notifications. | 2 | Low | No |
@@ -504,6 +504,8 @@ Admin stories sit on top of everything else, since they manage what entrants and
 
 For Part 3 we're focusing on the main stuff an entrant needs, so getting identified by their device, searching and browsing campsites, seeing the details, joining or leaving a waiting list, and managing their profile.
 
-For those entrant stories to actually work, the owner side has to be there too. So owners also need to be able to register a campsite, view and edit it, create a lottery with its registration period, booking period and number of winners, and see who joined the waitlist. That's the minimum needed for entrants to have something to join.
+For those entrant stories to actually work, the owner side has to be there too. So owners also need to be able to register a campsite, view and edit it, create a lottery with its registration period, booking period, number of winners and waitlist limit, update the lottery, and see who joined the waitlist. That's the minimum needed for entrants to have something to join.
 
-Everything else is pushed to Part 4. That includes the automatic draw, notifications, reservations, QR codes, messaging and the admin tools, since most of them depend on the lottery draw being done first.
+We're also doing some stories early that don't depend on the lottery draw or reservations, so the work is spread out more evenly before the checkpoint. That's QR code generating and scanning, notification settings, and the basic admin tools for browsing and removing campsites, profiles and images. That brings Part 3 to 30 stories.
+
+Everything else is pushed to Part 4. That includes the automatic draw, lottery notifications, reservations, messaging and the admin logs, since most of them depend on the lottery draw being done first.
