@@ -39,6 +39,24 @@ Collaborators:
 - AvailabilitySchedule
 - Notification
 
+## Profile
+
+Responsibilities:
+
+- Users are able to create and manage their profiles.
+- User profiles contain information that can be deleted or modified such as name, email, phone number, and profile picture.
+- User can choose on if they would like to receive notifications or not.
+- The application identifies each user via their devices.
+- Users can have different roles but not restricted to one such as: Entrant, Campsite owner, and Admin.
+- Profiles are associated with reservations and lottery waiting-list entries.
+
+Collaborators:
+
+- Reservation
+- WaitingList
+- WaitlistEntry
+- Notification
+- CampsiteOwner
 
 Role 6: Workflow classes (Lottery, WaitingList, Notification, etc.)
 
