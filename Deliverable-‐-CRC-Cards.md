@@ -20,6 +20,26 @@ Collaborators:
 - CampsiteRating
 
 
+## Reservation
+
+Responsibilities:
+
+- Whichever entrant wins the lottery gets the opportunity to make a reservation.
+- Entrants can choose dates based on the campsite availability.
+- Model needs to keep track of what dates are chosen by the entrants and what campsite they are for.
+- Entrants should be able to view previous and current reservations.
+- Entrants should be able to cancel all or any of the current reservations.
+- Campsite owners are permitted to reject reservation requests.
+- Model needs to track reservation status, such as confirmed, cancelled, or rejected.
+
+Collaborators:
+
+- Campsite
+- Profile
+- AvailabilitySchedule
+- Notification
+
+
 Role 6: Workflow classes (Lottery, WaitingList, Notification, etc.)
 
 This page presents our initial object-oriented analysis of the application. It identifies the main classes, their responsibilities, and how they work together to support the app’s requirements.
