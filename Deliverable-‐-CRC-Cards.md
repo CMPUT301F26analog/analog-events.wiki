@@ -74,6 +74,29 @@ Collaborators:
 - Reservation
 - CampsiteOwner
 
+## CampsiteOwner
+
+Responsibilities:
+
+- Owners can register one or many campsites, and also be able to view or edit their information including details, images and amenities.
+- Owners can create and manage lotteries for one or multiple campsites.
+- Owners can view campsite availabilities and active, past, and cancelled reservations.
+- Owners can manage campsite availabilities and reject reservation requests.
+- Owners can view entrants on their lottery waiting lists.
+- Owners are permitted to send notifications and message entrants, they are also able to view previously sent notifications.
+
+Collaborators:
+
+- Profile
+- Campsite
+- AvailabilitySchedule
+- Reservation
+- Lottery
+- WaitingList
+- Notification
+
+
+## Campsite
 
 
 Role 6: Workflow classes (Lottery, WaitingList, Notification, etc.)
