@@ -1,9 +1,26 @@
 Role 5: Core classes (Campsite, Reservation, Profile, etc.)
 
 
+## Campsite
+
+Responsibilities:
+
+- Allows campsite owners to register a campsite in the listing.
+- Allows campsite owners to edit information on existing campsites.
+- Entrants can search for campsites and view campsite information.
+- Stores the campsite information, such as name, location, price, images, amenities, and rules.
+- Keeps track of campsite availability and allows campsites to be included in the lottery.
+
+Collaborators:
+
+- CampsiteOwner
+- AvailabilitySchedule
+- Reservation
+- Lottery
+- CampsiteRating
+
+
 Role 6: Workflow classes (Lottery, WaitingList, Notification, etc.)
-
-
 
 This page presents our initial object-oriented analysis of the application. It identifies the main classes, their responsibilities, and how they work together to support the app’s requirements.
 
