@@ -41,6 +41,14 @@ Additional project documentation and deliverables will be added as development p
 
 Meeting notes, task discussions, TA feedback, and progress updates will be documented here throughout the project.
 
+### Scrum #1: Project Part 2 - 10/17/2026
+- Decided on app layout, name, and design (See _Deliverable - UI Mocksups & Storyboards_ for confirmation)
+- Updates to _Deliverable - CRC Cards_ in regards to additional classes
+- Merging of admin stories and addition of acceptance criteria on _Deliverable - Product Backlog_
+- Divided out issues and future code components amongst team members to ensure preference of task and fairness of workload
+- Discussion of the 'WOW' factor, and the potential to implement it
+
+
 ## Useful Links
 
 - [GitHub Repository](https://github.com/CMPUT301F26analog/analog-events)
