@@ -96,7 +96,20 @@ Collaborators:
 - Notification
 
 
-## Campsite
+## CampsiteRating
+
+Responsibilities:
+
+- Entrants should be able to give ratings to campsites (US 01.13.01).
+- Campsite listings should display rating information (US 01.01.04).
+- The model needs the ratings to be correctly associated with respective campsites. 
+- Model can track particular entrant ratings to manage individual submissions. 
+- Model can calculate an overall rating using the ratings submitted by entrants.
+
+Collaborators:
+
+- Campsite
+- Profile
 
 
 Role 6: Workflow classes (Lottery, WaitingList, Notification, etc.)
