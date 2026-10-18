@@ -319,4 +319,191 @@ Each story is done when everything listed under it works.
 
 - The waitlist limit is optional, and leaving it empty means there's no limit
 - Once the waitlist is full, entrants can't join and get a message saying it's full
-- The limit has to be a positive
+- The limit has to be a positive whole number if it's set
+
+**US 02.05.01** Automatic winner draw
+
+- When the registration period ends, winners are picked at random from the waitlist
+- It picks the number of winners the owner set, or everyone if the waitlist is smaller
+- Who won and who didn't is saved in Firebase
+- The draw happens even if the owner doesn't open the app
+
+**US 02.06.01** View booked dates
+
+- Owner can see the booked dates for a campsite on a calendar
+- Only confirmed reservations show as booked
+- It updates when a reservation is made or cancelled
+
+**US 02.07.01** View active reservations
+
+- Owner sees confirmed reservations that haven't happened yet
+- Each one shows the entrant's name and dates
+- Only reservations for their own campsites show up
+
+**US 02.07.02** View past reservations
+
+- Owner sees reservations whose dates have already passed
+- Each one shows the entrant's name and dates
+- Past reservations don't show up in the active list
+
+**US 02.07.03** View cancelled reservations
+
+- Owner sees reservations that were cancelled by the entrant or rejected by the owner
+- Each one shows who cancelled it and when
+- Cancelled reservations don't show up in the active list
+
+**US 02.08.01** Reject reservation
+
+- Owner can reject an active reservation from their reservation list
+- They're asked to confirm before it's rejected
+- The reservation moves to the cancelled list
+- The entrant gets notified that it was rejected
+
+**US 02.09.01** View lottery waitlist
+
+- Owner can open the waitlist from the lottery screen
+- It shows the name of every entrant on it
+- It updates when entrants join or leave
+
+**US 02.10.01** Notify waitlist entrants
+
+- Owner can write a message and send it to everyone on a lottery's waitlist
+- Everyone on the waitlist gets the notification
+- Entrants who opted out of notifications (US 01.10.01) don't get it
+- The notification is saved in Firebase
+
+**US 02.10.02** View sent notifications
+
+- Owner sees a list of every notification they've sent
+- Each one shows the message, which lottery it went to, and the date
+- Newest ones show first
+
+**US 02.11.01** Confirm rules before reserving
+
+- The reservation screen shows the campsite's rules and cancellation policy
+- Entrant has to tick a box before they can confirm
+- The fact that they agreed is saved with the reservation
+
+**US 02.12.01** Message reserving entrant
+
+- Owner can open a message screen from an active reservation
+- The message only goes to that entrant
+- Messages are saved in Firebase so admins can review them (US 03.12.01)
+
+### Admin
+
+**US 03.01.01** Remove registered campsites
+
+- Admin can remove a campsite while browsing campsites
+- They have to confirm before it's removed
+- The campsite gets deleted from Firebase and entrants can't see it anymore
+
+**US 03.02.01** Remove profiles
+
+- Admin can remove a profile while browsing profiles
+- They have to confirm before it's removed
+- The profile gets deleted from Firebase and taken off any waiting lists
+
+**US 03.03.01** Remove images
+
+- Admin can remove any uploaded image
+- They have to confirm before it's removed
+- The image doesn't show up on the campsite or profile anymore
+
+**US 03.04.01** Browse campsites
+
+- Admin sees a list of every campsite in the app
+- Tapping one opens its details
+
+**US 03.05.01** Browse profiles
+
+- Admin sees a list of every profile in the app
+- Tapping one opens its details
+
+**US 03.06.01** Browse uploaded images
+
+- Admin sees all uploaded images, both campsite and profile ones
+- Tapping one shows which campsite or profile it belongs to
+- Admin can remove an image from here (US 03.03.01)
+
+**US 03.07.01** Remove violating owners
+
+- Admin can remove a campsite owner from their profile
+- They're asked to confirm before it happens
+- The owner's campsites and lotteries are removed too
+- Entrants with reservations at those campsites get notified
+
+**US 03.08.01** Review notification logs
+
+- Admin sees a list of every notification sent in the app
+- Each one shows who sent it, who it went to, the message and the date
+- Newest ones show first
+
+**US 03.11.01** Admin as owner or entrant
+
+- An admin can register campsites and run lotteries like any owner
+- An admin can join waitlists and reserve like any entrant
+- Admin-only screens are only shown to admins
+
+**US 03.12.01** Review owner message logs
+
+- Admin sees a list of every message owners have sent to entrants
+- Each one shows the sender, who it went to, the message and the date
+- Newest ones show first
+
+## Risk notes
+
+The entrant and owner sides depend on each other, so the high risk stories on both sides are the ones the whole app is built around.
+
+### Entrant
+
+**High risk**
+
+These are the main things an entrant needs to use the app. If any of them break, the app basically doesn't work.
+- Being identified by device (US 01.09.01)
+- Searching and seeing the list of campsites (US 01.01.01, 01.01.03)
+- Seeing campsite details (US 01.01.05)
+- Joining a lottery or waiting list (US 01.01.06, 01.02.01)
+
+**High but not in Part 3**
+
+The win notification (US 01.03.01) and seeing available dates (US 01.04.01) are important, since winners need to know they won and pick their dates. But they can't work until the owner side lottery draw (US 02.05.01) is done, so they're planned for Part 4.
+
+**Medium risk**
+
+Things like filtering, leaving a waiting list, cancelling, and updating or deleting a profile. It's a problem if these are missing, but entrants can still use the main parts of the app.
+
+QR scanning (US 01.12.01) is also medium, since entrants can still find a campsite by searching. It's 5 points though, because none of us have done QR scanning before.
+
+**Low risk**
+
+Ratings, the policy page, past reservations, CSV downloads, and opting out of notifications. If these are missing it's only a small issue.
+
+### Campsite owner
+
+**High risk**
+
+The entrant high risk stories can't work without these, since entrants need a campsite and a lottery to join. So they need to be done first too.
+- Registering a campsite and giving its details (US 02.01.01, 02.01.02)
+- Creating a lottery (US 02.04.01)
+- The automatic draw (US 02.05.01). It's 8 points because something has to run the draw even when nobody has the app open, and we haven't decided how yet.
+
+**Medium risk**
+
+The lottery settings (US 02.04.03, 02.04.04, 02.04.05) and viewing campsites (US 02.01.04, 02.03.01). Other stories rely on them, but they're small. QR codes (US 02.02.01), booked dates (US 02.06.01), rejecting a reservation (US 02.08.01), multi-campsite lotteries (US 02.04.02), and waitlist notifications (US 02.10.01) are medium because other features depend on them, but the main flow still works without them.
+
+**Low risk**
+
+Reservation lists, editing details, waitlist capacity, rules confirmation, sent notification history, and messaging entrants. If these are missing it's only a small issue.
+
+### Admin
+
+Admin stories sit on top of everything else, since they manage what entrants and owners create. Removing campsites, profiles, images and policy-violating owners (US 03.01.01, 03.02.01, 03.03.01, 03.07.01) is medium, since the app still works for entrants and owners without them, but bad content would stay up. Browsing campsites and profiles (US 03.04.01, 03.05.01) is also medium. Browsing images and reviewing logs (US 03.06.01, 03.08.01, 03.12.01) are low since they're read-only. Admin acting as owner or entrant (US 03.11.01) is high because it affects how we design user roles from the start, so we need to plan for it early even though it's built in Part 4.
+
+## Halfway checkpoint reasoning
+
+For Part 3 we're focusing on the main stuff an entrant needs, so getting identified by their device, searching and browsing campsites, seeing the details, joining or leaving a waiting list, and managing their profile.
+
+For those entrant stories to actually work, the owner side has to be there too. So owners also need to be able to register a campsite, view and edit it, create a lottery with its registration period, booking period and number of winners, and see who joined the waitlist. That's the minimum needed for entrants to have something to join.
+
+Everything else is pushed to Part 4. That includes the automatic draw, notifications, reservations, QR codes, messaging and the admin tools, since most of them depend on the lottery draw being done first.
