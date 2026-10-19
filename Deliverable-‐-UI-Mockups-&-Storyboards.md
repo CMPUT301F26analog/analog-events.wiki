@@ -17,6 +17,16 @@
 <img width="1117" height="765" alt="10. Campsite Details (First Closeup)" src="https://github.com/user-attachments/assets/4eba47bc-0c29-4601-89b1-f6fe0a8fcc8d" />
 <img width="1260" height="648" alt="10. Campsite Details (Second Closeup)" src="https://github.com/user-attachments/assets/f2fce949-ece5-452a-a1b8-75eceafa738e" />
 
+## Entrant
+### Lotteries/Home Screen
+
+
+## Owner
+TBD
+
+## Admin
+TBD
+
 
 # Campsite UI Style Markup
 
