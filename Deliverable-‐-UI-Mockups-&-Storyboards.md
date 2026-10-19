@@ -20,7 +20,12 @@
 
 # Campsite UI Style Markup
 
-<img width="896" height="1100" alt="Campsite App - Style" src="https://github.com/user-attachments/assets/93a48dfd-984b-46d1-8860-896e072fabed" />
+<img width="505" height="326" alt="Style Kit - Overview" src="https://github.com/user-attachments/assets/b11a6f87-d8b1-4714-9eb6-eb54f372e7b0" />
+<img width="780" height="755" alt="Style Kit - Names & Fonts" src="https://github.com/user-attachments/assets/776506c6-8e26-4a61-86c1-02111b9c19f2" />
+<img width="443" height="755" alt="Style Kit - Colours Pt.1" src="https://github.com/user-attachments/assets/ff512da2-f48c-4821-b1ae-34fa4ef954e1" />
+<img width="277" height="747" alt="Style Kit - Colours Pt.2" src="https://github.com/user-attachments/assets/e5551d3f-3979-4743-a8a4-4d855a5b101c" />
+<img width="525" height="900" alt="Style Kit - Images/Iconography" src="https://github.com/user-attachments/assets/53c3981d-fa55-448a-9089-75e7eee4b852" />
+
 
 # Entrant, Campsite Owner, and Admin Storyboards
 
