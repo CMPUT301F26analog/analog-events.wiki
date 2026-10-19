@@ -19,9 +19,9 @@
 
 ## Entrant
 ### Lotteries/Home Screen
-<img width="1237" height="500" alt="5. Entrant - Lotteries/Home Screen (Overview)" src="https://github.com/user-attachments/assets/724f231f-8437-4c98-b745-dfdef2b677e0" />
-<img width="501" height="623" alt="5. Entrant - Lotteries/Home Screen (First Closeup)" src="https://github.com/user-attachments/assets/b880b20f-ce47-498e-a633-dbdb46b263fd" />
-<img width="892" height="646" alt="5. Entrant - Lotteries/Home Screen (Second Closeup)" src="https://github.com/user-attachments/assets/45c6f353-fa01-4d76-a233-fdcb8d08a63e" />
+<img width="1489" height="604" alt="5. Entrant - Lotteries/Home Screen (Overview)" src="https://github.com/user-attachments/assets/3a9a06df-26a4-4e8a-81e7-a49e2a5634d6" />
+<img width="657" height="775" alt="5. Entrant - Lotteries/Home Screen (First Closeup)" src="https://github.com/user-attachments/assets/9a779ec3-12d3-4942-a880-2d30a0be1cf6" />
+<img width="1048" height="820" alt="5. Entrant - Lotteries/Home Screen (Second Closeup)" src="https://github.com/user-attachments/assets/2102b0ac-e37f-4e61-bc41-cdbeb42af368" />
 <img width="675" height="670" alt="5. Entrant - Lotteries/Home Screen (Third Closeup)" src="https://github.com/user-attachments/assets/c0e3d227-7fff-4005-a36e-e97b1fa99a5b" />
 
 ### Explore Map
@@ -49,6 +49,9 @@
 <img width="1209" height="520" alt="12. Entrant - Create Reservation (Overview)" src="https://github.com/user-attachments/assets/4eeb7954-496e-43a1-a6eb-47a01fa00458" />
 <img width="1027" height="615" alt="12. Entrant - Create Reservation (First Closeup)" src="https://github.com/user-attachments/assets/88b844ba-409d-456f-8480-9e2dd9e7a224" />
 <img width="966" height="675" alt="12. Entrant - Create Reservation (Second Closeup)" src="https://github.com/user-attachments/assets/24b1698a-a135-4809-a704-cfe3485f24a8" />
+
+### Notifications
+<img width="1671" height="674" alt="17. Entrant - Notifications" src="https://github.com/user-attachments/assets/0199ffff-4190-4acd-9652-97a982fd4f7b" />
 
 
 ## Owner
