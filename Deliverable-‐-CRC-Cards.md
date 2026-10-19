@@ -116,6 +116,39 @@ Role 6: Workflow classes (Lottery, WaitingList, Notification, etc.)
 
 This page presents our initial object-oriented analysis of the application. It identifies the main classes, their responsibilities, and how they work together to support the app’s requirements.
 
+## QRCode
+
+
+Responsibilities: 
+- Represents a unique QR code linked to a campsite listing.
+- Provides the listing link when the code is scanned.
+
+Collaborators:
+- Campsite
+
+
+## Image
+
+Responsibilities: 
+- Represents an uploaded campsite or profile image and stores its location.
+- Links the image to the campsite or profile it belongs to.
+
+Collaborators:
+- Campsite
+- Profile
+- Admin
+
+## Message:
+
+Responsibilities: 
+- Represents a message sent by a campsite owner to an entrant reserving their campsite.
+- Stores the sender, recipient, message text, and time sent.
+
+Collaborators:
+- Profile 
+- Reservation 
+- Admin
+
 
 ## Lottery
 
