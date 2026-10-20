@@ -9,6 +9,10 @@ See Github folder analog-events/doc/ for raw images.
 
 <img width="375" height="812" alt="Welcome Screen" src="https://github.com/user-attachments/assets/c865db69-9b50-4720-a063-071ecb808cd3" />
 <img width="375" height="812" alt="Product Tour - 1" src="https://github.com/user-attachments/assets/5aab2a87-2200-4487-b04f-0c82ab371ca0" />
+<img width="1125" height="2436" alt="Product Tour - 2" src="https://github.com/user-attachments/assets/e1abbc2e-a789-4c89-9bbd-a00cd5589b62" />
+<img width="1125" height="2436" alt="Product Tour - 3" src="https://github.com/user-attachments/assets/a440295e-0cc6-404a-9baa-8123cdc4d169" />
+
+
 
 
 ### Onboarding
