@@ -167,7 +167,7 @@ TBD
 
 <br>
 
-<img width="19865" height="12073" alt="owner_storyboard(1)" src="https://github.com/user-attachments/assets/0414790e-b7a6-4f22-af5b-953bfbeaa67f" />
+<img width="1800" height="800" alt="owner_storyboard(1)" src="https://github.com/user-attachments/assets/0414790e-b7a6-4f22-af5b-953bfbeaa67f" />
 
 **Right click image and view in new tab or download image to view in full resolution.**
 
@@ -177,7 +177,7 @@ TBD
 
 <br>
 
-<img width="1800" height="900" alt="admin_storyboard" src="https://github.com/user-attachments/assets/0274145f-72e7-42f9-a2f5-47d125fc1866" />
+<img width="1800" height="800" alt="admin_storyboard" src="https://github.com/user-attachments/assets/0274145f-72e7-42f9-a2f5-47d125fc1866" />
 
 **Right click image and view in new tab or download image to view in full resolution.**
 
