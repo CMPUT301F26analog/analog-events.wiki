@@ -161,7 +161,7 @@ TBD
 #### Admin Storyboard
 
 <img width="1800" height="900" alt="Admin_Story_Board_reduced" src="https://github.com/user-attachments/assets/5e6162e7-798f-4bc1-84cf-ae5a75b6de71" />
-__Right click image and view in new tab or download image to view in full resolution.__
+_**Right click image and view in new tab or download image to view in full resolution.**_
 
 
 # Campsite UI Style Markup
