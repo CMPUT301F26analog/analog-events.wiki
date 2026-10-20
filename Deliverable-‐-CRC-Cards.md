@@ -117,13 +117,50 @@ Role 6: Workflow classes (Lottery, WaitingList, Notification, etc.)
 This page presents our initial object-oriented analysis of the application. It identifies the main classes, their responsibilities, and how they work together to support the app’s requirements.
 
 
-| Class | Responsibilities | Collaborators |
-|---|---|---|
-| **QRCode** | Represents a unique QR code linked to a campsite listing.<br>Provides the listing link when the code is scanned.<br>The owner generates the unique code for a campsite, and scanning it opens the campsite listing. | Campsite<br>CampsiteOwner |
-| **Image** | Represents an uploaded campsite or profile image and stores its location.<br>Links the image to the campsite or profile it belongs to. | Campsite<br>Profile<br>Admin<br>CampsiteOwner |
-| **Message** | Represents a message sent by a campsite owner to an entrant reserving their campsite.<br>Stores the sender, recipient, message text, and time sent.<br>Can be sent to an entrant with a current or future reservation; past conversations are archived. | Profile<br>Reservation<br>Admin<br>CampsiteOwner<br>Campsite |
-| **Lottery** | Stores the lottery’s campsites, registration and booking periods, winner count, optional waitlist capacity, and status.<br>Coordinates with the draw process when registration ends.<br>Keeps track of whether registration is open or closed. | Campsite<br>WaitingList<br>LotteryDrawService |
-| **LotteryDrawService** | Starts the lottery draw after registration closes.<br>Gets eligible entrants from the waitlist and selects winners.<br>Updates the draw results.<br>Creates the result notification. | Lottery<br>WaitingList<br>WaitlistEntry<br>Notification |
-| **WaitingList** | Keeps the list of people waiting for a campsite.<br>Adds people when they join and removes them when they leave.<br>Stops new people from joining the list.<br>Shows the list to authorized people. | Profile<br>WaitlistEntry<br>Lottery |
-| **WaitlistEntry** | Represents one person’s entry in one lottery’s waitlist.<br>Keeps track of when they joined and whether they are waiting, won, lost, or left. | WaitingList<br>Lottery<br>Profile<br>CampsiteOwner |
-| **Notification** | Represents a message sent to an entrant.<br>Stores who receives it, what it says, and whether it was delivered or read.<br>Keeps a record of notifications so users can view their history.<br>Lets campsite owners view notifications they have sent.<br>Follows each user’s notification preferences. | LotteryDrawService<br>Profile<br>Reservation<br>CampsiteOwner<br>WaitingList |
+## QRCode
+
+| Responsibilities | Collaborators |
+|---|---|
+| Represents a unique QR code linked to a campsite listing.<br>Provides the listing link when the code is scanned.<br>The owner generates the unique code for a campsite, and scanning it opens the campsite listing. | Campsite<br>CampsiteOwner |
+
+## Image
+
+| Responsibilities | Collaborators |
+|---|---|
+| Represents an uploaded campsite or profile image and stores its location.<br>Links the image to the campsite or profile it belongs to. | Campsite<br>Profile<br>Admin<br>CampsiteOwner |
+
+## Message
+
+| Responsibilities | Collaborators |
+|---|---|
+| Represents a message sent by a campsite owner to an entrant reserving their campsite.<br>Stores the sender, recipient, message text, and time sent.<br>Can be sent to an entrant with a current or future reservation; past conversations are archived. | Profile<br>Reservation<br>Admin<br>CampsiteOwner<br>Campsite |
+
+## Lottery
+
+| Responsibilities | Collaborators |
+|---|---|
+| Stores the lottery’s campsites, registration and booking periods, winner count, optional waitlist capacity, and status.<br>Coordinates with the draw process when registration ends.<br>Keeps track of whether registration is open or closed. | Campsite<br>WaitingList<br>LotteryDrawService |
+
+## LotteryDrawService
+
+| Responsibilities | Collaborators |
+|---|---|
+| Starts the lottery draw after registration closes.<br>Gets eligible entrants from the waitlist and selects winners.<br>Updates the draw results.<br>Creates the result notification. | Lottery<br>WaitingList<br>WaitlistEntry<br>Notification |
+
+## WaitingList
+
+| Responsibilities | Collaborators |
+|---|---|
+| Keeps the list of people waiting for a campsite.<br>Adds people when they join and removes them when they leave.<br>Stops new people from joining the list.<br>Shows the list to authorized people. | Profile<br>WaitlistEntry<br>Lottery |
+
+## WaitlistEntry
+
+| Responsibilities | Collaborators |
+|---|---|
+| Represents one person’s entry in one lottery’s waitlist.<br>Keeps track of when they joined and whether they are waiting, won, lost, or left. | WaitingList<br>Lottery<br>Profile<br>CampsiteOwner |
+
+## Notification
+
+| Responsibilities | Collaborators |
+|---|---|
+| Represents a message sent to an entrant.<br>Stores who receives it, what it says, and whether it was delivered or read.<br>Keeps a record of notifications so users can view their history.<br>Lets campsite owners view notifications they have sent.<br>Follows each user’s notification preferences. | LotteryDrawService<br>Profile<br>Reservation<br>CampsiteOwner<br>WaitingList |
