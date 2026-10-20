@@ -45,6 +45,27 @@ See Github folder analog-events/doc/ for raw images.
 <br>
 <br>
 
+<img width="3335" height="90" alt="Categories" src="https://github.com/user-attachments/assets/b00b82bc-e6bf-4b27-b0b2-d4885c980616" />
+
+<br>
+
+<img width="375" height="812" alt="Home - Entrant - Your Lotteries (Accepted)" src="https://github.com/user-attachments/assets/985bab51-1852-44ab-9401-5ccd30af992f" /> 
+<img width="375" height="812" alt="Home - Entrant - Your Lotteries (Waiting)" src="https://github.com/user-attachments/assets/91c95a7d-fb4c-4295-a9eb-c7460f39f6be" /> 
+<img width="375" height="812" alt="Home - Entrant - Your Lotteries (Reserved)" src="https://github.com/user-attachments/assets/db138541-0a65-47c6-ba99-0d8b7c3a3e62" /> 
+<img width="375" height="812" alt="Home - Entrant - Your Lotteries (Cancelled)" src="https://github.com/user-attachments/assets/dcecf069-cc7b-48fc-8be0-93ccd581d80e" />
+<img width="375" height="812" alt="Home - Entrant - Your Lotteries (Declined)" src="https://github.com/user-attachments/assets/ec76960d-a0fe-4f45-81a7-9d59fe6de068" />
+<img width="375" height="812" alt="Home - Entrant - Your Lotteries (On Waitlist)" src="https://github.com/user-attachments/assets/722b116f-50cc-4af2-8792-2e426ddeb60a" />
+<img width="375" height="812" alt="Home - Entrant - Your Lotteries (Expired)" src="https://github.com/user-attachments/assets/b84e72fe-1972-49a2-8c83-bafdb6ac85d3" /> <img width="375" height="812" alt="Home - Entrant - Your Lotteries (Empty)" src="https://github.com/user-attachments/assets/6c968857-99c5-4cae-89b4-9f86f43fec41" />
+
+<br>
+<br>
+
+
+
+
+
+
+
 
 
 
