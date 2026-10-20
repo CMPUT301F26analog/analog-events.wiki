@@ -5,6 +5,12 @@ See Github folder analog-events/doc/ for raw images.
 ![Birchbark Camping APP UI overall with comments](https://github.com/CMPUT301F26analog/analog-events/blob/main/doc/birchbark_app_overview.png)
 *For a high quality SVG version, please visit the team google drive as file size exceeds 100MB: https://drive.google.com/drive/folders/1NbLRUO6XwB_-iH5m48iUKPI1buckeO8y?usp=drive_link*
 
+<img width="1800" height="180" alt="Categories" src="https://github.com/user-attachments/assets/9f371f9a-9f4f-40ff-951b-a185eef55f69" />
+
+<img width="375" height="812" alt="Welcome Screen" src="https://github.com/user-attachments/assets/c865db69-9b50-4720-a063-071ecb808cd3" />
+<img width="375" height="812" alt="Product Tour - 1" src="https://github.com/user-attachments/assets/5aab2a87-2200-4487-b04f-0c82ab371ca0" />
+
+
 ### Onboarding
 <img width="947" height="696" alt="1. Onboarding" src="https://github.com/user-attachments/assets/50dba947-d498-450e-a4a9-99ff5c2f5e41" />
 
