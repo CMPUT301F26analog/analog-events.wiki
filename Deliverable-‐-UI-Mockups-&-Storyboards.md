@@ -2,6 +2,9 @@ See Github Folder "UI Mockups & Storyboards" for downloadable files
 
 # Screens/Pages With Comments
 ## General 
+![Birchbark Camping APP UI overall with comments](https://github.com/CMPUT301F26analog/analog-events/blob/main/doc/birchbark_app_overview.png)
+*For a high quality SVG version, please visit the team google drive as file size exceeds 100MB: https://drive.google.com/drive/folders/1NbLRUO6XwB_-iH5m48iUKPI1buckeO8y?usp=drive_link*
+
 ### Onboarding
 <img width="947" height="696" alt="1. Onboarding" src="https://github.com/user-attachments/assets/50dba947-d498-450e-a4a9-99ff5c2f5e41" />
 
