@@ -139,12 +139,16 @@ Collaborators:
 - Campsite
 - Profile
 - Admin
+- CampsiteOwner
+***
+
 
 ## Message:
 
 Responsibilities: 
 - Represents a message sent by a campsite owner to an entrant reserving their campsite.
 - Stores the sender, recipient, message text, and time sent.
+- It can be sent to an entrant with a current or future reservation, and past conversations are archived.
 
 Collaborators:
 - Profile 
@@ -228,3 +232,7 @@ Collaborators:
 - Reservation 
 - CampsiteOwner
 - WaitingList
+
+***
+
+***
