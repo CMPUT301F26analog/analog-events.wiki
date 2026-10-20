@@ -36,18 +36,21 @@ See Github folder analog-events/doc/ for raw images.
 <br>
 <br>
 
+<img width="1800" height="180" alt="Categories" src="https://github.com/user-attachments/assets/b77c383f-6d18-4363-90eb-7df97382175f" />
+
+<br>
+
+<img width="375" height="812" alt="Account Setup - Finishing Account" src="https://github.com/user-attachments/assets/9ddf0ea0-7fd3-41c7-810f-80d1c8337585" /> <img width="375" height="812" alt="Account Set
+<img width="375" height="812" alt="Account Setup - Finishing Account New Username" src="https://github.com/user-attachments/assets/e37319b9-b683-4232-9eec-2314f5f1772e" />
+<img width="375" height="812" alt="Account Setup - Finishing Account New Username" src="https://github.com/user-attachments/assets/72cf80bc-5409-494f-bd74-3e38b8e29c09" /> 
+<img width="375" height="812" alt="Account Setup - Success" src="https://github.com/user-attachments/assets/b809eb04-4e36-41f8-93e3-424a8775ca25" />
+
+<br>
+<br>
 
 
 
 
-### Entry
-<img width="980" height="678" alt="2. Entry" src="https://github.com/user-attachments/assets/9a7022f9-23ba-480c-86f7-47f3514db3ff" />
-
-### Register
-<img width="952" height="681" alt="3. Register" src="https://github.com/user-attachments/assets/caff3204-b625-4d9a-91ce-0d59693b3bd2" />
-
-### Account Setup
-<img width="1074" height="670" alt="4. Account Setup" src="https://github.com/user-attachments/assets/9004c0b5-e50f-4f1b-9ffa-4756b480548e" />
 
 ### Campsite Details
 <img width="1182" height="485" alt="10. Campsite Details (Overview)" src="https://github.com/user-attachments/assets/83391769-a865-4736-a6b4-aef57b5c1c7f" />
