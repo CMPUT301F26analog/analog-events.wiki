@@ -12,6 +12,8 @@ See Github folder analog-events/doc/ for raw images.
 <img width="375" height="812" alt="Product Tour - 2" src="https://github.com/user-attachments/assets/e1abbc2e-a789-4c89-9bbd-a00cd5589b62" />
 <img width="375" height="812" alt="Product Tour - 3" src="https://github.com/user-attachments/assets/a440295e-0cc6-404a-9baa-8123cdc4d169" />
 
+
+
 <img width="1800" height="90" alt="Categories" src="https://github.com/user-attachments/assets/cef13b0a-7989-4219-b31f-830110622c85" />
 
 
