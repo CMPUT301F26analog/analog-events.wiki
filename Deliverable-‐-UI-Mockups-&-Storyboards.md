@@ -1,4 +1,4 @@
-See Github Folder "UI Mockups & Storyboards" for downloadable files
+See Github folder analog-events/doc/ for raw images.
 
 # Screens/Pages With Comments
 ## General 
