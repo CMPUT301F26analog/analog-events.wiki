@@ -31,7 +31,10 @@ See Github folder analog-events/doc/ for raw images.
 <br>
 
 <img width="375" height="884" alt="Register" src="https://github.com/user-attachments/assets/bcfda7d6-9c56-4072-ac01-32afe7903d5a" />
-<img width="375" height="884" alt="Register - form filled" src="https://github.com/user-attachments/assets/d9e57024-a4c8-4b47-8e89-a8cfb5c8952d" />
+<img width="375" height="884" alt="Register - form filled" src="https://github.com/user-attachments/assets/d9e57024-a4c8-4b47-8e89-a8cfb5c8952d" /><img width="375" height="812" alt="Register - OTP" src="https://github.com/user-attachments/assets/84dce766-feb0-4a59-aa03-9f400285ed4a" /><img width="375" height="812" alt="Register - Term and condititon" src="https://github.com/user-attachments/assets/eb0ec93c-14dc-4978-b817-b5d66d7ec899" />
+
+<br>
+<br>
 
 
 
