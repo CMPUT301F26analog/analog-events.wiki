@@ -36,14 +36,11 @@ See Github folder analog-events/doc/ for raw images.
 <br>
 <br>
 
-<img width="1800" height="180" alt="Categories" src="https://github.com/user-attachments/assets/b77c383f-6d18-4363-90eb-7df97382175f" />
+<img width="1800" height="90" alt="Categories" src="https://github.com/user-attachments/assets/b77c383f-6d18-4363-90eb-7df97382175f" />
 
 <br>
 
-<img width="375" height="812" alt="Account Setup - Finishing Account" src="https://github.com/user-attachments/assets/9ddf0ea0-7fd3-41c7-810f-80d1c8337585" /> <img width="375" height="812" alt="Account Set
-<img width="375" height="812" alt="Account Setup - Finishing Account New Username" src="https://github.com/user-attachments/assets/e37319b9-b683-4232-9eec-2314f5f1772e" />
-<img width="375" height="812" alt="Account Setup - Finishing Account New Username" src="https://github.com/user-attachments/assets/72cf80bc-5409-494f-bd74-3e38b8e29c09" /> 
-<img width="375" height="812" alt="Account Setup - Success" src="https://github.com/user-attachments/assets/b809eb04-4e36-41f8-93e3-424a8775ca25" />
+<img width="375" height="812" alt="Account Setup - Finishing Account" src="https://github.com/user-attachments/assets/9ddf0ea0-7fd3-41c7-810f-80d1c8337585" /> <img width="375" height="812" alt="Account Setup - Finishing Account New Username" src="https://github.com/user-attachments/assets/e37319b9-b683-4232-9eec-2314f5f1772e" /> <img width="375" height="812" alt="Account Setup - Finishing Account New Username" src="https://github.com/user-attachments/assets/72cf80bc-5409-494f-bd74-3e38b8e29c09" /> <img width="375" height="812" alt="Account Setup - Success" src="https://github.com/user-attachments/assets/b809eb04-4e36-41f8-93e3-424a8775ca25" />
 
 <br>
 <br>
