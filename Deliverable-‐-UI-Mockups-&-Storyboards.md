@@ -7,17 +7,24 @@ See Github folder analog-events/doc/ for raw images.
 
 <img width="1800" height="180" alt="Categories" src="https://github.com/user-attachments/assets/9f371f9a-9f4f-40ff-951b-a185eef55f69" />
 
+<br>
+
 <img width="375" height="812" alt="Welcome Screen" src="https://github.com/user-attachments/assets/c865db69-9b50-4720-a063-071ecb808cd3" />
 <img width="375" height="812" alt="Product Tour - 1" src="https://github.com/user-attachments/assets/5aab2a87-2200-4487-b04f-0c82ab371ca0" />
 <img width="375" height="812" alt="Product Tour - 2" src="https://github.com/user-attachments/assets/e1abbc2e-a789-4c89-9bbd-a00cd5589b62" />
 <img width="375" height="812" alt="Product Tour - 3" src="https://github.com/user-attachments/assets/a440295e-0cc6-404a-9baa-8123cdc4d169" />
 
-
+<br>
+<br>
 
 <img width="1800" height="90" alt="Categories" src="https://github.com/user-attachments/assets/cef13b0a-7989-4219-b31f-830110622c85" />
 
+<br>
 
 <img width="375" height="812" alt="Entry Screen" src="https://github.com/user-attachments/assets/96e33299-24f4-4e96-8f49-c89ad446c697" /> <img width="375" height="812" alt="Admin" src="https://github.com/user-attachments/assets/3af7fce1-2a2d-4c05-afb4-670ff19538f0" /> <img width="375" height="812" alt="Entry - Success" src="https://github.com/user-attachments/assets/fc2c2c46-d9fd-4f34-af1f-236c56d14e98" /> <img width="375" height="852" alt="Entry - Failed" src="https://github.com/user-attachments/assets/803145c4-8f5b-4692-8fff-020158ef778d" />
+
+<br>
+<br>
 
 ### Entry
 <img width="980" height="678" alt="2. Entry" src="https://github.com/user-attachments/assets/9a7022f9-23ba-480c-86f7-47f3514db3ff" />
