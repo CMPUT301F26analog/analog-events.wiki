@@ -1,3 +1,5 @@
+See Github Folder "UI Mockups & Storyboards" for downloadable files
+
 # Screens/Pages With Comments
 ## General 
 ### Onboarding
@@ -60,17 +62,49 @@ TBD
 ## Admin
 TBD
 
-
 # Entrant, Campsite Owner, and Admin Storyboards
 
-## Role 3: Entrant screens and storyboards
-<img width="582" height="393" alt="Campsite App - Screens - Entrant" src="https://github.com/user-attachments/assets/d7568dd3-067c-4890-bf1f-494e00530897" />
-<img width="812" height="1023" alt="Campsite App - Storyboard (Overview) - Entrant" src="https://github.com/user-attachments/assets/682a58fc-59af-4c05-ae2b-900ed719719c" />
-<img width="1601" height="707" alt="Campsite App - Storyboard - Entrant" src="https://github.com/user-attachments/assets/0c5d9f5e-55af-4201-bb9f-2e86bc3df6cf" />
+## Entrant Storyboards
+### Overview
+<img width="12342" height="auto" alt="Storyboards - Diagrams" src="https://github.com/user-attachments/assets/5971741d-01f9-41ed-992e-2938548a279c" />
+
+### General Flow
+<img width="853" height="auto" alt="Storyboards - Flow" src="https://github.com/user-attachments/assets/7b59c7ab-438f-45de-ad71-5e46a252586e" />
+<img width="1134" height="auto" alt="Storyboard Explanations" src="https://github.com/user-attachments/assets/413792a7-c2ed-41fa-947d-7abcfd878528" />
+
+
+### SB 001 - First Launch & Account Management
+<img width="8260" height="auto" alt="SB 001 - First Launch" src="https://github.com/user-attachments/assets/cd0b4846-0b92-413c-9c50-88f3d362f0e7" />
+
+### SB 002 - Apply/Leave for Reservations
+<img width="5008" height="auto" alt="SB 002 - Search" src="https://github.com/user-attachments/assets/549a69b4-5d31-4eb8-befe-5a71a43eea6e" />
+
+### SB 003 - Accept Reservation (One)
+<img width="5829" height="auto" alt="SB 003 - Reservation A" src="https://github.com/user-attachments/assets/1c9579d4-e558-405f-87b8-1fc024790efd" />
+
+### SB 004 - View Reservation
+<img width="202" height="auto" alt="SB 004 - Reservation B" src="https://github.com/user-attachments/assets/cbc22f4a-a818-4005-8541-9317e1d46baa" />
+
+### SB 005 - Join/Leave Waitlist
+<img width="1190" height="auto" alt="SB 005 - Waitlist" src="https://github.com/user-attachments/assets/fafd9080-7886-4d1b-b064-baa69816f017" />
+
+### SB 006 - Cancel Reservation
+<img width="3320" height="auto" alt="SB 006 - Cancel" src="https://github.com/user-attachments/assets/52b666c2-73cc-4393-a46f-ff2b4d25ed20" />
+
+### SB 007 - Decline Reservation & Lost Reservation
+<img width="2497" height="auto" alt="SB 007 - Decline" src="https://github.com/user-attachments/assets/bc7f9818-9e85-45b8-9c49-0a6546f9c5bc" />
+
+### SB 008 - QR Scan
+<img width="702" height="auto" alt="SB 008 - QR Code" src="https://github.com/user-attachments/assets/30d297c2-924f-4870-b792-7da552dff744" />
+
+### SB 009 - Rating
+<img width="5068" height="auto" alt="SB 009 - Rating" src="https://github.com/user-attachments/assets/fd0cf245-36a5-4e26-bfe4-5fbf231eb87d" />
 
 ## Role 4: Owner/Admin screens and storyboards
 
-<img width="896" height="1600" alt="Campsite App - Storyboard - Owner" src="https://github.com/user-attachments/assets/de7aad36-814c-436c-b8a2-a0a542be3ad2" />
+<img width="896" height="auto" alt="Campsite App - Storyboard - Owner" src="https://github.com/user-attachments/assets/de7aad36-814c-436c-b8a2-a0a542be3ad2" />
+
+
 
 # Campsite UI Style Markup
 
