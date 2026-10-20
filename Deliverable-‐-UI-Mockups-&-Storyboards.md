@@ -26,6 +26,17 @@ See Github folder analog-events/doc/ for raw images.
 <br>
 <br>
 
+<img width="1800" height="180" alt="Categories" src="https://github.com/user-attachments/assets/07eb7dfc-e9a9-4915-bd4b-b337e283a6ee" />
+
+<br>
+
+<img width="375" height="884" alt="Register" src="https://github.com/user-attachments/assets/bcfda7d6-9c56-4072-ac01-32afe7903d5a" />
+<img width="375" height="884" alt="Register - form filled" src="https://github.com/user-attachments/assets/d9e57024-a4c8-4b47-8e89-a8cfb5c8952d" />
+
+
+
+
+
 ### Entry
 <img width="980" height="678" alt="2. Entry" src="https://github.com/user-attachments/assets/9a7022f9-23ba-480c-86f7-47f3514db3ff" />
 
