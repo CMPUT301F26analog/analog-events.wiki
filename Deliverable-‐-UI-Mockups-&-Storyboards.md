@@ -158,7 +158,9 @@ TBD
 
 ## Role 4: Owner/Admin screens and storyboards
 
-<img width="896" height="auto" alt="Campsite App - Storyboard - Owner" src="https://github.com/user-attachments/assets/de7aad36-814c-436c-b8a2-a0a542be3ad2" />
+#### Admin Storyboard
+
+<img width="15693" height="7111" alt="Admin_Story_Board_reduced" src="https://github.com/user-attachments/assets/5e6162e7-798f-4bc1-84cf-ae5a75b6de71" />
 
 
 
