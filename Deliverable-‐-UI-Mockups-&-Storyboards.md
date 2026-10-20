@@ -160,7 +160,7 @@ TBD
 
 #### Admin Storyboard
 
-<img width="1800" height="900" alt="Admin_Story_Transparent(1)" src="https://github.com/user-attachments/assets/73acedf8-991b-4407-8283-c6410662fa5e" />
+<img width="1800" height="900" alt="admin_storyboard" src="https://github.com/user-attachments/assets/0274145f-72e7-42f9-a2f5-47d125fc1866" />
 
 **Right click image and view in new tab or download image to view in full resolution.**
 
