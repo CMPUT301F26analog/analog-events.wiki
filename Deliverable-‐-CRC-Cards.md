@@ -122,9 +122,11 @@ This page presents our initial object-oriented analysis of the application. It i
 Responsibilities: 
 - Represents a unique QR code linked to a campsite listing.
 - Provides the listing link when the code is scanned.
+- The owner generates the unique code for a campsite, and scanning it opens the campsite listing.
 
 Collaborators:
 - Campsite
+- CampsiteOwner
 
 
 ## Image
@@ -148,7 +150,8 @@ Collaborators:
 - Profile 
 - Reservation 
 - Admin
-
+- CampsiteOwner
+- Campsite
 
 ## Lottery
 
@@ -207,7 +210,7 @@ Collaborators:
 - WaitingList
 - Lottery 
 - Profile
-
+- CampsiteOwner
 
 ## Notification
 
@@ -215,9 +218,13 @@ Collaborators:
 Responsibilities: 
 - Represents a message sent to an entrant.
 - Stores the details of the message sent (who receives it, what it says, and whether it was delivered or read).
+- Keeps a record of notifications sent so users can view their notification history.
+- Lets campsite owners view notifications they have sent.
+- Follows each user’s notification preferences when sending notifications.
 
 Collaborators:
 - LotteryDrawService 
 - Profile 
 - Reservation 
-
+- CampsiteOwner
+- WaitingList
