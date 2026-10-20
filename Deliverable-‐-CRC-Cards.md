@@ -1,115 +1,42 @@
-Role 5: Core classes (Campsite, Reservation, Profile, etc.)
 
+**Role 5: Core classes (Campsite, Reservation, Profile, etc.)**
 
 ## Campsite
 
-Responsibilities:
-
-- Allows campsite owners to register a campsite in the listing.
-- Allows campsite owners to edit information on existing campsites.
-- Entrants can search for campsites and view campsite information.
-- Stores the campsite information, such as name, location, price, images, amenities, and rules.
-- Keeps track of campsite availability and allows campsites to be included in the lottery.
-
-Collaborators:
-
-- CampsiteOwner
-- AvailabilitySchedule
-- Reservation
-- Lottery
-- CampsiteRating
-
+| Responsibilities | Collaborators |
+|---|---|
+| Allows campsite owners to register a campsite in the listing.<br>Allows campsite owners to edit information on existing campsites.<br>Entrants can search for campsites and view campsite information.<br>Stores the campsite information, such as name, location, price, images, amenities, and rules.<br>Keeps track of campsite availability and allows campsites to be included in the lottery. | CampsiteOwner<br>AvailabilitySchedule<br>Reservation<br>Lottery<br>CampsiteRating |
 
 ## Reservation
 
-Responsibilities:
-
-- Whichever entrant wins the lottery gets the opportunity to make a reservation.
-- Entrants can choose dates based on the campsite availability.
-- Model needs to keep track of what dates are chosen by the entrants and what campsite they are for.
-- Entrants should be able to view previous and current reservations.
-- Entrants should be able to cancel all or any of the current reservations.
-- Campsite owners are permitted to reject reservation requests.
-- Model needs to track reservation status, such as confirmed, cancelled, or rejected.
-
-Collaborators:
-
-- Campsite
-- Profile
-- AvailabilitySchedule
-- Notification
+| Responsibilities | Collaborators |
+|---|---|
+| Whichever entrant wins the lottery gets the opportunity to make a reservation.<br>Entrants can choose dates based on the campsite availability.<br>Model needs to keep track of what dates are chosen by the entrants and what campsite they are for.<br>Entrants should be able to view previous and current reservations.<br>Entrants should be able to cancel all or any of the current reservations.<br>Campsite owners are permitted to reject reservation requests.<br>Model needs to track reservation status, such as confirmed, cancelled, or rejected. | Campsite<br>Profile<br>AvailabilitySchedule<br>Notification |
 
 ## Profile
 
-Responsibilities:
-
-- Users are able to create and manage their profiles.
-- User profiles contain information that can be deleted or modified such as name, email, phone number, and profile picture.
-- User can choose on if they would like to receive notifications or not.
-- The application identifies each user via their devices.
-- Users can have different roles but not restricted to one such as: Entrant, Campsite owner, and Admin.
-- Profiles are associated with reservations and lottery waiting-list entries.
-
-Collaborators:
-
-- Reservation
-- WaitingList
-- WaitlistEntry
-- Notification
-- CampsiteOwner
+| Responsibilities | Collaborators |
+|---|---|
+| Users are able to create and manage their profiles.<br>User profiles contain information that can be deleted or modified such as name, email, phone number, and profile picture.<br>User can choose on if they would like to receive notifications or not.<br>The application identifies each user via their devices.<br>Users can have different roles but not restricted to one such as: Entrant, Campsite owner, and Admin.<br>Profiles are associated with reservations and lottery waiting-list entries. | Reservation<br>WaitingList<br>WaitlistEntry<br>Notification<br>CampsiteOwner |
 
 ## AvailabilitySchedule
 
-Responsibilities:
-
-- Campsite owners can decide what days to list their campsite available for and be able to modify them.
-- Entrants who win the lottery can select the dates based on campsite availability.
-- Model needs to keep track of dates that are already blocked with booking. (Assuming one reservation per campsite per night.)
-- Owners can view the dates their campsite is booked for.
-- The Model should prevent two reservations from booking the same campsite for overlapping dates resulting in conflicts. (Check-in and check-out dates should be considered separately, as another entrant may be able to check in on the same day the previous entrant checks out. This needs to be confirmed with the TA.)
-
-Collaborators:
-
-- Campsite
-- Reservation
-- CampsiteOwner
+| Responsibilities | Collaborators |
+|---|---|
+| Campsite owners can decide what days to list their campsite available for and be able to modify them.<br>Entrants who win the lottery can select the dates based on campsite availability.<br>Model needs to keep track of dates that are already blocked with booking. (Assuming one reservation per campsite per night.)<br>Owners can view the dates their campsite is booked for.<br>The Model should prevent two reservations from booking the same campsite for overlapping dates resulting in conflicts. (Check-in and check-out dates should be considered separately, as another entrant may be able to check in on the same day the previous entrant checks out. This needs to be confirmed with the TA.) | Campsite<br>Reservation<br>CampsiteOwner |
 
 ## CampsiteOwner
 
-Responsibilities:
-
-- Owners can register one or many campsites, and also be able to view or edit their information including details, images and amenities.
-- Owners can create and manage lotteries for one or multiple campsites.
-- Owners can view campsite availabilities and active, past, and cancelled reservations.
-- Owners can manage campsite availabilities and reject reservation requests.
-- Owners can view entrants on their lottery waiting lists.
-- Owners are permitted to send notifications and message entrants, they are also able to view previously sent notifications.
-
-Collaborators:
-
-- Profile
-- Campsite
-- AvailabilitySchedule
-- Reservation
-- Lottery
-- WaitingList
-- Notification
-
+| Responsibilities | Collaborators |
+|---|---|
+| Owners can register one or many campsites, and also be able to view or edit their information including details, images and amenities.<br>Owners can create and manage lotteries for one or multiple campsites.<br>Owners can view campsite availabilities and active, past, and cancelled reservations.<br>Owners can manage campsite availabilities and reject reservation requests.<br>Owners can view entrants on their lottery waiting lists.<br>Owners are permitted to send notifications and message entrants, they are also able to view previously sent notifications. | Profile<br>Campsite<br>AvailabilitySchedule<br>Reservation<br>Lottery<br>WaitingList<br>Notification |
 
 ## CampsiteRating
 
-Responsibilities:
+| Responsibilities | Collaborators |
+|---|---|
+| Entrants should be able to give ratings to campsites (US 01.13.01).<br>Campsite listings should display rating information (US 01.01.04).<br>The model needs the ratings to be correctly associated with respective campsites.<br>Model can track particular entrant ratings to manage individual submissions.<br>Model can calculate an overall rating using the ratings submitted by entrants. | Campsite<br>Profile |
 
-- Entrants should be able to give ratings to campsites (US 01.13.01).
-- Campsite listings should display rating information (US 01.01.04).
-- The model needs the ratings to be correctly associated with respective campsites. 
-- Model can track particular entrant ratings to manage individual submissions. 
-- Model can calculate an overall rating using the ratings submitted by entrants.
-
-Collaborators:
-
-- Campsite
-- Profile
 
 
 Role 6: Workflow classes (Lottery, WaitingList, Notification, etc.)
