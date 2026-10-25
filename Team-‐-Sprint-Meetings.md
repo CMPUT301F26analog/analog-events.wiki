@@ -2,9 +2,9 @@
 Meeting notes, task discussions, TA feedback, and progress updates will be documented here throughout the project. Order of names based on order in [Team Members](https://github.com/CMPUT301F26analog/analog-events/wiki/Team-Analog-%E2%80%94-CMPUT-301-Fall-2026#team-members).
 
 ### Quick Links
-[Scrum #1: Project Part 2 Discussion - 10/17/2026](https://github.com/CMPUT301F26analog/analog-events/wiki/Team-%E2%80%90-Spring-Meetings#scrum-1-project-part-2-discussion---10172026)
+[Scrum #1: Project Part 2 Discussion - 10/17/2026](https://github.com/CMPUT301F26analog/analog-events/wiki/Team-%E2%80%90-Sprint-Meetings#scrum-1-project-part-2-discussion---10172026)
 
-[Scrum #2: Project Part 3 Initial Discussion - 10/24/2026](https://github.com/CMPUT301F26analog/analog-events/wiki/Team-%E2%80%90-Spring-Meetings#scrum-2-project-part-3-initial-discussion---10242026)
+[Scrum #2: Project Part 3 Initial Discussion - 10/24/2026](https://github.com/CMPUT301F26analog/analog-events/wiki/Team-%E2%80%90-Sprint-Meetings#scrum-1-project-part-2-discussion---10172026)
 
 ## Scrum #1: Project Part 2 Discussion - 10/17/2026
 ### The Week:
