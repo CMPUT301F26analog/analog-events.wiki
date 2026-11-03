@@ -6,6 +6,8 @@ Meeting notes, task discussions, TA feedback, and progress updates will be docum
 
 [Scrum #2: Project Part 3 Initial Discussion - 10/24/2026](https://github.com/CMPUT301F26analog/analog-events/wiki/Team-%E2%80%90-Sprint-Meetings#scrum-2-project-part-3-initial-discussion---10242026)
 
+[Scrum #3: Project Part 3 Lab Discussion - 10/27/2026]()
+
 ## Scrum #1: Project Part 2 Discussion - 10/17/2026
 ### The Week:
 
@@ -202,3 +204,112 @@ What could improve:
 * Try to follow UI structure ([Check here](https://github.com/CMPUT301F26analog/analog-events/wiki/Deliverable-%E2%80%90-UI-Mockups-&-Storyboards))
 * Everyone start working on their parts for Project Part 3
 * Discuss any remaining questions with TA
+
+## Scrum #3: Project Part 3 Lab Discussion - 10/27/2026
+### The Week:
+
+Overview (From Scrum #2)
+
+<img width="607" height="auto" alt="Order of Steps" src="https://github.com/user-attachments/assets/a998b19c-c402-432b-8715-21346b1b1a6a" />
+<img width="612" height="auto" alt="Team Member's Tasks" src="https://github.com/user-attachments/assets/a4f26a74-a706-4397-9eb6-19f9ee0e99ed" />
+
+
+
+Eliza 
+* Campsite list, details and search screens using fake campsites (see above)
+* Update lottery listing (UI portion, Akshat working on logic/model)
+* View campsite details by scanning the promotional QR code
+* Finalize ideas of 'Device ID' with Riley
+* Deletion of profiles
+* Joining waiting list for campsite lottery
+* Search for campsites
+* See campsite details information (**Solo: Must complete by halfway checkpoint**)
+* See campsite summary information  (**Solo: Must complete by halfway checkpoint**)
+* See list of campsites based on filters (**Solo: Must complete by halfway checkpoint**)
+
+
+Anahita 
+* Admin browse screens for campsites and profiles using fake data (see above)
+* Generate QR code
+* Provide campsite details
+* Browse profiles (**Solo: Must complete by halfway checkpoint**)
+* Browse campsites (**Solo: Must complete by halfway checkpoint**)
+* Remove images
+* Remove profiles
+* Remove registered campsites
+* View campsite details by scanning the promotional QR code
+
+Riley 
+* Finalize ideas of 'Device ID' with Eliza
+* Generate QR code
+* Provide campsite details
+* Register campsite
+* Remove images
+* Remove profiles
+* Remove registered campsites
+* View campsite details by scanning the promotional QR code
+
+Akshat 
+* Lottery logic (i.e., checking registration, booking dates, and number of winners)  (see above)
+* Set waitlist capacity (**Solo: Must complete by halfway checkpoint**) 
+* Update lottery listing (Logic/model portion, Eliza working on UI)
+* Set number of winners (**Solo: Must complete by halfway checkpoint**)
+* Set booking period (**Solo: Must complete by halfway checkpoint**)
+* Set registration period (**Solo: Must complete by halfway checkpoint**)
+* Create lottery
+
+Yash 
+* Owner campsite screens (my campsites list, details, edit) using fake campsites  (see above)
+* Create lottery
+* View my campsites (**Solo: Must complete by halfway checkpoint**)
+* View campsite details (**Solo: Must complete by halfway checkpoint**)
+* Update campsite details (**Solo: Must complete by halfway checkpoint**)
+* Provide campsite details
+* Register campsite
+* Search for campsites
+
+Krish 
+* Profile edit screen using a fake profile  (see above)
+* Notifications settings using a fake profile  (see above)
+* View lottery waitlist (**Solo: Must complete by halfway checkpoint**)
+* Create lottery
+* Opt out of receiving notifications (**Solo: Must complete by halfway checkpoint**)
+* Deletion of profiles
+* Update personal information (**Solo: Must complete by halfway checkpoint**)
+* Leave waitlist for campsite lottery (**Solo: Must complete by halfway checkpoint**)
+* Join waitlist for campsite lottery
+* Join active lottery from campsite details screen (**Solo: Must complete by halfway checkpoint**)
+
+### Sprint Review:
+Completed Work:
+* Initial setup of Android Studio project for the team
+* Firestore connection and database
+* General planning of layout, deliverables, expectations
+* Sprints Meeting Page
+* Shared UML diagram file for members
+* Creation of reference pages (LLM and general)
+
+To be done: 
+* Remainder of Project Part 3
+
+### Sprint Retrospective:
+What went well:
+* Discussion of what next week will look like
+* Clear communication and expectations
+* Asked lots of good questions with TA
+
+What could improve: 
+* Really focus on communication these upcoming weeks
+* If you’re feeling overwhelmed, don’t hesitate to ask for help!
+
+### Action Items & Next Steps:
+* Try to split each user story as a class
+   1. Could be arbitrary, but try to keep classes under 100 lines of code
+   2. Way easier for us to do this at the start, then merge later
+   3. Keep as general as possible
+* Create initial project files, reference files, and shared UML file (Make sure to update everything as we complete them)
+* Try to follow UI structure ([Check here](https://github.com/CMPUT301F26analog/analog-events/wiki/Deliverable-%E2%80%90-UI-Mockups-&-Storyboards))
+* Everyone start working on their parts for Project Part 3
+* Discuss any remaining questions with TA
+* Working with 'dev' branches, and pushing to main only before the project deadline
+* From now on, these serve as lab meetings rather than lab walkthroughs. Show up!!
