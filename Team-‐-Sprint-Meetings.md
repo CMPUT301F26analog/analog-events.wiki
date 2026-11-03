@@ -6,7 +6,7 @@ Meeting notes, task discussions, TA feedback, and progress updates will be docum
 
 [Scrum #2: Project Part 3 Initial Discussion - 10/24/2026](https://github.com/CMPUT301F26analog/analog-events/wiki/Team-%E2%80%90-Sprint-Meetings#scrum-2-project-part-3-initial-discussion---10242026)
 
-[Scrum #3: Project Part 3 Lab Discussion - 10/27/2026]()
+[Scrum #3: Project Part 3 Lab Discussion - 10/27/2026](https://github.com/CMPUT301F26analog/analog-events/wiki/Team-%E2%80%90-Sprint-Meetings#scrum-3-project-part-3-lab-discussion---10272026)
 
 ## Scrum #1: Project Part 2 Discussion - 10/17/2026
 ### The Week:
