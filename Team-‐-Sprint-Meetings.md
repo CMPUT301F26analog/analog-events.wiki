@@ -10,6 +10,8 @@ Meeting notes, task discussions, TA feedback, and progress updates will be docum
 
 [Scrum #4: Project Part 3 Lab Discussion - 11/03/2026](https://github.com/CMPUT301F26analog/analog-events/wiki/Team-%E2%80%90-Sprint-Meetings#scrum-4-project-part-3-lab-discussion---11042026)
 
+[Scrum #5: Project Part 3 Check In - 11/05/2026]()
+
 ## Scrum #1: Project Part 2 Discussion - 10/17/2026
 ### The Week:
 
@@ -316,7 +318,7 @@ What could improve:
 * Working with 'dev' branches, and pushing to main only before the project deadline
 * From now on, these serve as lab meetings rather than lab walkthroughs. Show up!!
 
-## Scrum #4: Project Part 3 Lab Discussion - 11/04/2026
+## Scrum #4: Project Part 3 Lab Discussion - 11/03/2026
 ### The Week:
 
 Overview (From Scrum #2)
@@ -426,3 +428,81 @@ What could improve:
 * Discuss any remaining questions with TA
 * Working with 'dev' branches, and pushing to main only before the project deadline
 * From now on, these serve as lab meetings rather than lab walkthroughs. Show up!!
+
+## Scrum #5: Project Part 3 Check In - 11/05/2026
+### The Week:
+
+Eliza 
+* Push 'Device ID' with Riley
+* Push lottery listing UI portion with Akshat
+* Finish & push filtering branch
+
+Anahita 
+* Generate QR code
+* Remove images
+* Remove profiles
+* Remove registered campsites
+
+Riley 
+* Push 'Device ID' with with Eliza
+* Generate QR code
+* Remove images
+* Remove profiles
+* Remove registered campsites
+
+Akshat 
+* Help out with merges
+
+Yash 
+* Create lottery
+
+Krish 
+* Join active lottery from campsite details screen
+* Update personal information
+* Opt out of receiving notifications
+* Create lottery
+* Deletion of profiles
+
+
+### Sprint Review:
+Completed Work:
+* Joining waiting list for campsite lottery
+* Search for campsites
+* See campsite details information 
+* See campsite summary information
+* Browse screens
+* Provide campsite details
+* View my campsites
+* View campsite details
+* Update campsite details
+* Register campsite
+* Leave waitlist for campsite lottery
+* Join waitlist for campsite lottery
+* View lottery waitlist
+
+To be done: 
+* Planning of Demo for Project Part 3
+   * Need to email TA regarding it
+   * Suggestion for lab session after reading week
+* Email TA with what our plans/division looks like for reading week
+* Getting everything working together
+* Reviewing all PRs
+
+### Sprint Retrospective:
+What went well:
+* Discussion of what everyone has been working on
+* Clear communication and expectations
+* Allocation of final roles and deadlines
+
+What could improve: 
+* Understanding of PRs and branches by next project part
+
+### Action Items & Next Steps:
+* Keep updating project files, reference files, and shared UML file
+* Update product backlog as you go on
+* Working with 'dev' branches, and pushing to main only before the project deadline
+* From now on, these serve as lab meetings rather than lab walkthroughs. Show up!!
+* Pushing everything to 'dev' and resolving conflicts
+* Fixing flow of the app
+* Lots of testing
+* Pushing everything to 'main' before deadline
