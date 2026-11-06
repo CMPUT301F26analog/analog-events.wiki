@@ -250,8 +250,11 @@ Each story is done when everything listed under it works.
 
 - Form has fields for name, location, description, max occupancy, map location, image and tags
 - Name, location and max occupancy are required, and the owner gets an error if any are missing
-- Image is optional, so the campsite saves fine without one
-- Map location is picked on a map and saved as coordinates
+- Image is optional, so the campsite saves fine without one (image upload planned for Part 4)
+- Map location is picked on a map and saved as coordinates (planned for Part 4)
+- Owner can also add a price per night, rules and a cancellation policy, these are optional
+- Plan for Part 4, map pin will use OpenStreetMap (osmdroid) since it's free and doesn't need an API key or billing account like Google Maps
+- Plan for Part 4, images will be shrunk and saved straight in Firestore with the campsite instead of Firebase Storage, since Storage now needs a paid plan
 
 **US 02.01.03** Update campsite details
 
