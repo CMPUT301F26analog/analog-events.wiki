@@ -11,7 +11,7 @@
 | ID | User Story | Points | Risk | Halfway |
 |---|---|---|---|---|
 | US 01.01.01 | As an entrant, I want to search for campsites. | 3 | High | Yes |
-| US 01.01.02 | As an entrant, I want to filter campsites by location, date, and number of guests. | 5 | Medium | No |
+| US 01.01.02 | As an entrant, I want to filter campsites by location, date, and number of guests. | 5 | Medium | Yes |
 | US 01.01.03 | As an entrant, I want to see a list of campsites based on my filters. | 2 | High | Yes |
 | US 01.01.04 | As an entrant, I want to see campsite summary information including name, location, maximum occupancy, and rating. | 1 | Medium | Yes |
 | US 01.01.05 | As an entrant, I want to see details of a campsite. | 2 | High | Yes |
@@ -34,7 +34,7 @@
 | US 01.09.01 | As an entrant, I want to be identified by my device, so that I do not have to use a username and password. | 3 | High | Yes |
 | US 01.10.01 | As an entrant, I want to opt out of receiving notifications. | 2 | Low | Yes |
 | US 01.11.01 | As an entrant, I want to see the app policy and guidelines. | 1 | Low | No |
-| US 01.12.01 | As an entrant, I want to view campsite details by scanning the promotional QR code. | 5 | Medium | Yes |
+| US 01.12.01 | As an entrant, I want to view campsite details by scanning the promotional QR code. | 5 | Medium | No |
 | US 01.13.01 | As an entrant, I want to give a rating for a campsite. | 3 | Low | No |
 
 ## Campsite Owner
