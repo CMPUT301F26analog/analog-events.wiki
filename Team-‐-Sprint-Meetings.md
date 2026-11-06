@@ -12,7 +12,7 @@ Meeting notes, task discussions, TA feedback, and progress updates will be docum
 
 [Scrum #5: Project Part 3 Check In - 11/05/2026](https://github.com/CMPUT301F26analog/analog-events/wiki/Team-%E2%80%90-Sprint-Meetings#scrum-5-project-part-3-check-in---11052026)
 
-[Scrum #6: Project Part 3 Finalization - 11/06/2026]()
+[Scrum #6: Project Part 3 Finalization - 11/06/2026](https://github.com/CMPUT301F26analog/analog-events/wiki/Team-%E2%80%90-Sprint-Meetings#scrum-6-project-part-3-finalization---11062026)
 
 ## Scrum #1: Project Part 2 Discussion - 10/17/2026
 ### The Week:
@@ -513,52 +513,35 @@ What could improve:
 ### The Week:
 
 Eliza 
-* Push 'Device ID' with Riley
-* Push lottery listing UI portion with Akshat
-* Finish & push filtering branch
+* Help out with merges and documentation
 
 Anahita 
 * Generate QR code
 * Remove images
-* Remove profiles
-* Remove registered campsites
+* Help out with merges and documentation
 
 Riley 
-* Push 'Device ID' with with Eliza
 * Generate QR code
 * Remove images
-* Remove profiles
-* Remove registered campsites
+* Help out with merges and documentation
 
 Akshat 
-* Help out with merges
+* Help out with merges and documentation
 
 Yash 
-* Create lottery
+* Help out with merges and documentation
 
 Krish 
-* Join active lottery from campsite details screen
-* Update personal information
-* Opt out of receiving notifications
-* Create lottery
-* Deletion of profiles
-
+* Help out with merges and documentation
 
 ### Sprint Review:
 Completed Work:
-* Joining waiting list for campsite lottery
-* Search for campsites
-* See campsite details information 
-* See campsite summary information
-* Browse screens
-* Provide campsite details
-* View my campsites
-* View campsite details
-* Update campsite details
-* Register campsite
-* Leave waitlist for campsite lottery
-* Join waitlist for campsite lottery
-* View lottery waitlist
+* Previous Project Part 3 work
+* Device ID
+* Lottery listing UI
+* Filtering
+* Deletion of profiles
+* Opt out of recieving notifications
 
 To be done: 
 * Planning of Demo for Project Part 3
