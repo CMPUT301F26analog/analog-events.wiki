@@ -515,9 +515,9 @@ Everything else is pushed to Part 4. That includes the automatic draw, lottery n
 
 ## Part 3 outcome
 
-We finished 31 stories by the Part 3 checkpoint. That's different from the plan above in two ways:
+We finished 32 stories by the Part 3 checkpoint. That's different from the plan above in two ways:
 
 - **Moved to Part 4:** US 02.02.01 (generate QR code) and US 03.03.01 (remove images). Remove images depends on image upload, which we already moved to Part 4 with US 02.01.02. QR generation needed more setup than we had time for once the lottery and waitlist flow took priority.
-- **Done early:** US 01.06.01 and US 01.06.02 (active and past reservation lists, PR #91) and US 02.11.01 (confirm rules before reserving, PR #92). The screens and tests are done. Connecting them to the app and Firebase depends on the reservation model (US 01.05.01), which is still Part 4.
+- **Done early:** US 01.06.01 and US 01.06.02 (active and past reservation lists, PR #91) and US 02.11.01 (confirm rules before reserving, PR #92). The screens and tests are done. Connecting them to the app and Firebase depends on the reservation model (US 01.05.01), which is still Part 4. US 03.11.01 (admin as owner or entrant) is also done: admins can switch to owner or entrant from the role selection screen.
 
 The Halfway column above still shows our original plan.
