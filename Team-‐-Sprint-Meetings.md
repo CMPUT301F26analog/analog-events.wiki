@@ -14,7 +14,7 @@ Meeting notes, task discussions, TA feedback, and progress updates will be docum
 
 [Scrum #6: Project Part 3 Finalization - 11/06/2026](https://github.com/CMPUT301F26analog/analog-events/wiki/Team-%E2%80%90-Sprint-Meetings#scrum-6-project-part-3-finalization---11062026)
 
-[Scrum #7: Reading Week Plan - 11/08/2026]()
+[Scrum #7: Reading Week Plan - 11/08/2026](https://github.com/CMPUT301F26analog/analog-events/wiki/Team-%E2%80%90-Sprint-Meetings#scrum-7-reading-week-plan---11082026)
 
 ## Scrum #1: Project Part 2 Discussion - 10/17/2026
 ### The Week:
