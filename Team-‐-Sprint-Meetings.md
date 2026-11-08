@@ -14,6 +14,8 @@ Meeting notes, task discussions, TA feedback, and progress updates will be docum
 
 [Scrum #6: Project Part 3 Finalization - 11/06/2026](https://github.com/CMPUT301F26analog/analog-events/wiki/Team-%E2%80%90-Sprint-Meetings#scrum-6-project-part-3-finalization---11062026)
 
+[Scrum #7: Reading Week Plan - 11/08/2026]()
+
 ## Scrum #1: Project Part 2 Discussion - 10/17/2026
 ### The Week:
 
@@ -569,3 +571,71 @@ What could improve:
 * Fixing flow of the app
 * Lots of testing
 * Pushing everything to 'main' before deadline
+
+## Scrum #7: Reading Week Plan - 11/08/2026
+### The Week:
+
+Eliza 
+* Debugging throughout the program (Fix 3 bugs/UI fixes)
+* Work with Image Gallery (Planning, discussion, research)
+
+Anahita 
+* Debugging throughout the program (Fix 3 bugs/UI fixes)
+* Working with Camera/QR Code (Planning, discussion, research)
+
+Riley 
+* Debugging throughout the program (Fix 3 bugs/UI fixes)
+* Working with Camera/QR Code (Planning, discussion, research)
+
+Akshat 
+* Debugging throughout the program (Fix 3 bugs/UI fixes)
+* Work with Messaging/Notifications (Planning, discussion, research)
+
+Yash 
+* Debugging throughout the program (Fix 3 bugs/UI fixes)
+* Work with Image Gallery (Planning, discussion, research)
+
+Krish 
+* Debugging throughout the program (Fix 3 bugs/UI fixes)
+* Work with Messaging/Notifications (Planning, discussion, research)
+
+### Sprint Review:
+Completed Work:
+* Submitted Project Part 3
+* Email about 'Reading Week Plan'
+
+To be done: 
+* Prepare for the demo (have to schedule another scrum)
+* Start working on Project Part 4
+* General cleanup & making things look nice
+* Camera and QR integration
+* Making app (entrant & owner screens) look more like UI Mockups
+* Messaging/notifications system
+* Image gallery system (pull images from database) --> #1 priority now
+* Calendar (look at 15 from UI Mockups) & Confirmation page
+* Map implementation (find whatever is easiest for our needs)
+* Fill out Peer Review Form
+* References & LLM doc in .gitignore and just push to dev for a citation rather than a PR
+* Check LLM reference if it's correct, and update the code rather than LLM if it's incorrect
+
+### Sprint Retrospective:
+What went well:
+* Discussion of what everyone's expectations and roles are
+* Allocation of final roles and deadlines
+
+What could improve: 
+* Make sure to update Product Backlog and Issues!!
+* Keep PRs really small (even if it's bug fixes)
+* Multiplicities on UML diagram, and really evaluate it 
+
+### Action Items & Next Steps:
+* Starting working on Project Part 4
+* 2 people per group (messaging/notifications, image gallery, camera & qr code)
+* * #1 Priority: Image Gallery - Eliza & Yash
+* * #2 Priority: Camera & QR Code - Anahita & Riley
+* * #3 Priority: Messaging/Notifications - Akshat & Krish
+* Update UML as you go on
+* Update product backlog as you go on
+* Working with 'dev' branches, and pushing to main only before the project deadline
+* From now on, these serve as lab meetings rather than lab walkthroughs. Show up!!
+* Everybody debug & fix UI (try to do 3 over reading week)
