@@ -16,6 +16,8 @@ Meeting notes, task discussions, TA feedback, and progress updates will be docum
 
 [Scrum #7: Reading Week Plan - 11/08/2026](https://github.com/CMPUT301F26analog/analog-events/wiki/Team-%E2%80%90-Sprint-Meetings#scrum-7-reading-week-plan---11082026)
 
+[Scrum #8: Post Reading Week - 11/15/2026]()
+
 ## Scrum #1: Project Part 2 Discussion - 10/17/2026
 ### The Week:
 
@@ -639,3 +641,60 @@ What could improve:
 * Working with 'dev' branches, and pushing to main only before the project deadline
 * From now on, these serve as lab meetings rather than lab walkthroughs. Show up!!
 * Everybody debug & fix UI (try to do 3 over reading week)
+
+## Scrum #8: Post Reading Week - 11/15/2026
+### The Week:
+
+Eliza 
+* Work with Image Gallery (Planning, discussion, research)
+
+Anahita 
+* Working with Camera/QR Code (Planning, discussion, research)
+
+Riley 
+* Working with Camera/QR Code (Planning, discussion, research)
+
+Akshat 
+* Work with Messaging/Notifications (Planning, discussion, research)
+
+Yash 
+* Work with Image Gallery (Planning, discussion, research)
+
+Krish 
+* Work with Messaging/Notifications (Planning, discussion, research)
+
+### Sprint Review:
+Completed Work:
+* Group walkthrough
+
+To be done: 
+* Prepare for the demo (have to schedule another scrum)
+* Keep working on Project Part 4
+* General cleanup & making things look nice
+* See above tasks for individuals (Camera, QR, Messaging/Notifications)
+* Calendar (look at 15 from UI Mockups) & Confirmation page
+* Map implementation (find whatever is easiest for our needs)
+* References & LLM doc in .gitignore and just push to dev for a citation rather than a PR
+* Check LLM reference if it's correct, and update the code rather than LLM if it's incorrect
+
+### Sprint Retrospective:
+What went well:
+* Discussion of what the demo will look like
+* Verbal discussion of bugs to go through and evaluate
+
+What could improve: 
+* Make sure to update Product Backlog and Issues!!
+* Keep PRs really small (even if it's bug fixes)
+* Multiplicities on UML diagram, and really evaluate it 
+
+### Action Items & Next Steps:
+* Starting working on Project Part 4
+* 2 people per group (messaging/notifications, image gallery, camera & qr code)
+* * #1 Priority: Image Gallery - Eliza & Yash
+* * #2 Priority: Camera & QR Code - Anahita & Riley
+* * #3 Priority: Messaging/Notifications - Akshat & Krish
+* Update UML & product backlog as you go on
+* Working with 'dev' branches, and pushing to main only before the project deadline
+* From now on, these serve as lab meetings rather than lab walkthroughs. Show up!!
+* Everybody debug, refactoring, & fix UI
+* Walkthrough what TA wants
