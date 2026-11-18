@@ -18,6 +18,8 @@ Meeting notes, task discussions, TA feedback, and progress updates will be docum
 
 [Scrum #8: Post Reading Week - 11/15/2026](https://github.com/CMPUT301F26analog/analog-events/wiki/Team-%E2%80%90-Sprint-Meetings#scrum-8-post-reading-week---11152026)
 
+[Scrum #9: Project Part 3 Demo - 11/17/2026]()
+
 ## Scrum #1: Project Part 2 Discussion - 10/17/2026
 ### The Week:
 
@@ -698,3 +700,114 @@ What could improve:
 * From now on, these serve as lab meetings rather than lab walkthroughs. Show up!!
 * Everybody debug, refactoring, & fix UI
 * Walkthrough what TA wants
+
+## Scrum #9: Project Part 3 Demo - 11/17/2026
+### The Week:
+
+Eliza 
+* Work with Image Gallery (Planning, discussion, research)
+* Work on integrating filter into UI
+* Work on Entrant screens using Anahita's admin screens as base (& see UI Mockups)
+* Their issues for Project Part 4
+* Any additional demo changes pertaining to their specific parts (see notes & wait for TA grading)
+
+Anahita 
+* Working with Camera/QR Code (Planning, discussion, research)
+* Work on getting Admin test cases
+* Their issues for Project Part 4
+* Any additional demo changes pertaining to their specific parts (see notes & wait for TA grading)
+
+Riley 
+* Working with Camera/QR Code (Planning, discussion, research)
+* Their issues for Project Part 4
+* Any additional demo changes pertaining to their specific parts (see notes & wait for TA grading)
+
+Akshat 
+* Work with Messaging/Notifications (Planning, discussion, research)
+* Their issues for Project Part 4
+* Any additional demo changes pertaining to their specific parts (see notes & wait for TA grading)
+
+Yash 
+* Work with Image Gallery (Planning, discussion, research)
+* Find out more about the map requirements that we plan to implement
+* Work on Owner screens using Anahita's admin screens as base (& see UI Mockups)
+* Their issues for Project Part 4
+* Any additional demo changes pertaining to their specific parts (see notes & wait for TA grading)
+
+Krish 
+* Work with Messaging/Notifications (Planning, discussion, research)
+* Add documentation to test cases
+* Add integration to UI for certain user stories (reservations, notifications, join lottery)
+* Their issues for Project Part 4
+* Any additional demo changes pertaining to their specific parts (see notes & wait for TA grading)
+
+### Sprint Review:
+Completed Work:
+* Went through Project Part 3 demo with TA
+* Discussion of what needs to be updated
+
+To be done: 
+* General:
+* * Keep working on Project Part 4
+* * General cleanup & making things look nice (really need a nice looking UI, from TA's advice)
+* * See above tasks for individuals (Camera, QR, Messaging/Notifications)
+* * Calendar (look at 15 from UI Mockups) & Confirmation page
+* * Map implementation (find whatever is easiest for our needs)
+* * References & LLM doc in .gitignore and just push to dev for a citation rather than a PR
+* * Check LLM reference if it's correct, and update the code rather than LLM if it's incorrect
+* * The changes from the demo (look at 'Sprint Retrospective: What could improve' of this Scrum meeting)
+* * New user story/stories were added --> Look at them as a team and decide how to go about it, and who's in charge of getting them done
+* Bugs to be aware of:
+* * Dates with registration and booking (conflict due to time type)
+* * Phone number update (confirm with Riley about this)
+* * Profile updates messages (gives 2 rather than 1)
+
+### Sprint Retrospective:
+What went well:
+* Team communication is really good
+* Code style & conventions look fine
+* UML looks solid
+* Sprint meetings information is solid
+
+What could improve: 
+* Group Discussion:
+* * Keep PRs really small (even if it's bug fixes)
+* General TA Notes:
+* * Make sure to update Product Backlog and Issues!!
+* * Put UML diagram in wiki, rather than in the 'doc' folder we have
+* * We need more meaningful comments in our test and code files (for ex: EditLotteryScreenTest.kt has no useful comments, per TA's request)
+* * Need consistent LLM and referencing comment style
+* * Need consistent comment style
+* * Add user stories to all the respective code & test cases
+* * For UI Mockups, add screenshots that have roughly 4 screens each in them because TA mentioned she can't read them properly 
+* Demo TA Notes:
+* * Make the app look pretty for Project Part 4
+* * Entrants should be able to also view their waitlist (whoever is in charge of waitlist should implement this)
+* * Small bug with updating profile --> We get 2 messages rather than 1
+* * For reservations, owners should be able to see all the details about the user
+* * Add comments and documentation on test cases
+* * Really start wiring early --> Push, merge frequently
+* * There are some missing user stories & test cases. Please fix them.
+* * We will get all the information sometime soon, so be on the lookout.
+
+### Action Items & Next Steps:
+* Code Work:
+* * Continue working on Project Part 4
+* * 2 people per group (messaging/notifications, image gallery, camera & qr code)
+* * * #1 Priority: Image Gallery - Eliza & Yash
+* * * #2 Priority: Camera & QR Code - Anahita & Riley
+* * * #3 Priority: Messaging/Notifications - Akshat & Krish
+* General Considerations:
+* * Update UML & product backlog as you go on
+* * Working with 'dev' branches, and pushing to main only before the project deadline
+* * Next week is the last lab meeting with TA (i.e., chance to talk in person)
+* * Everybody debug, refactoring, & fix UI
+* * Holding another scrum sometime this week, so be aware
+* Final Demo:
+* * Prepare for final demo
+* * Reminder that demo is in front of everyone (including Hindle, potentially Hazel)
+* * Every team member should contribute to the demo (i.e., say something, not just click on the screens and be there)
+* * High recommendation to not do standup comedy (unless super confident, which I don't think we are), because it takes up time
+* * Consider that we're the product team, and we want to do an elevator pitch (Hindle mentioned that each demo is likely going to be 3 minutes)
+* * Rehearse prior to the demo (2-3 times)
+* * Should pick 2-3 screens/stories we're confident in/like, and focus on that (due to limited time & capturing people's attention)
