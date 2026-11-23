@@ -20,6 +20,8 @@ Meeting notes, task discussions, TA feedback, and progress updates will be docum
 
 [Scrum #9: Project Part 3 Demo - 11/17/2026](https://github.com/CMPUT301F26analog/analog-events/wiki/Team-%E2%80%90-Sprint-Meetings#scrum-9-project-part-3-demo---11172026)
 
+[Scrum #10: Project Part 4 Discussion - 11/22/2026]()
+
 ## Scrum #1: Project Part 2 Discussion - 10/17/2026
 ### The Week:
 
@@ -803,6 +805,173 @@ What could improve:
 * * Next week is the last lab meeting with TA (i.e., chance to talk in person)
 * * Everybody debug, refactoring, & fix UI
 * * Holding another scrum sometime this week, so be aware
+* Final Demo:
+* * Prepare for final demo
+* * Reminder that demo is in front of everyone (including Hindle, potentially Hazel)
+* * Every team member should contribute to the demo (i.e., say something, not just click on the screens and be there)
+* * High recommendation to not do standup comedy (unless super confident, which I don't think we are), because it takes up time
+* * Consider that we're the product team, and we want to do an elevator pitch (Hindle mentioned that each demo is likely going to be 3 minutes)
+* * Rehearse prior to the demo (2-3 times)
+* * Should pick 2-3 screens/stories we're confident in/like, and focus on that (due to limited time & capturing people's attention)
+
+## Scrum #10: Project Part 4 Discussion - 11/22/2026
+### The Week:
+
+Eliza 
+* Work with Image Gallery (Planning, discussion, research)
+* Work on Entrant screens using Anahita's admin screens as base (& see UI Mockups)
+* Fix UI mockups (4 to a page)
+* Find out what their new user stories are
+* Any additional demo changes pertaining to their specific parts (see TA notes)
+* Their issues for Project Part 4
+* * [US 02.04.02 Multi-campsite lottery]
+* * [US 01.13.01 Give a rating for a campsite]
+* * [US 01.12.01 View campsite details by scanning the promotional QR code]
+* * [US 01.11.01 See the app policy and guidelines]
+* * [US 01.05.01 Receive confirmation of my campsite reservation]
+* * [US 01.04.02 If I win a multiple campsite lottery, I want to choose which campsite to reserve and which dates I want]
+* * [US 01.04.01 If I win the lottery, I want to see available dates that I can reserve the campsite for]
+* * [US 01.03.01 Receive a notification when I win the campsite lottery]
+
+Anahita 
+* Working with Camera/QR Code (Planning, discussion, research)
+* Work on getting Admin test cases
+* Find out what their new user stories are
+* Any additional demo changes pertaining to their specific parts (see TA notes)
+* Their issues for Project Part 4
+* * [US 03.12.01 Review owner message logs]
+* * [US 03.07.01 Remove violating owners]
+* * [US 03.06.01 Browse uploaded images]
+* * [US 02.12.01 Message reserving entrant]
+* * [US 02.10.01 Notify waitlist entrants]
+* * [US 02.08.01 Reject reservation]
+* * [US 02.06.01 View booked dates]
+* * [US 02.02.01 Generate QR code]
+* * [US 03.03.01 Remove images]
+* * [US 01.12.01 View campsite details by scanning the promotional QR code]
+* * [US 01.05.02 Receive reservation by notification or downloadable CSV]
+* * [US 01.03.01 Receive a notification when I win the campsite lottery]
+
+Riley 
+* Working with Camera/QR Code (Planning, discussion, research)
+* Work on integrating the missing user stories into UI
+* Find out what their new user stories are
+* Any additional demo changes pertaining to their specific parts (see TA notes)
+* Their issues for Project Part 4
+* * [US 03.07.01 Remove violating owners]
+* * [US 03.06.01 Browse uploaded images]
+* * [US 02.12.01 Message reserving entrant]
+* * [US 02.10.01 Notify waitlist entrants]
+* * [US 02.05.01 Automatic winner draw]
+* * [US 02.02.01 Generate QR code]
+* * [US 03.03.01 Remove images]
+* * [US 01.12.01 View campsite details by scanning the promotional QR code]
+* * [US 01.05.02 Receive reservation by notification or downloadable CSV]
+* * [US 01.04.02 If I win a multiple campsite lottery, I want to choose which campsite to reserve and which dates I want]
+* * [US 01.03.02 Receive a notification when I lose the campsite lottery]
+
+Akshat 
+* Work with Messaging/Notifications (Planning, discussion, research)
+* Make a UML Wiki page
+* Find out what their new user stories are
+* Any additional demo changes pertaining to their specific parts (see TA notes)
+* Their issues for Project Part 4
+* * [US 02.07.03 View cancelled reservations]
+* * [US 02.07.02 View past reservations]
+* * [US 02.07.01 View active reservations]
+* * [US 02.06.01 View booked dates]
+* * [US 02.05.01 Automatic winner draw]
+* * [US 02.04.02 Multi-campsite lottery]
+* * [US 01.04.03 If I win the lottery, I want to decline a reservation if I changed my mind or if none of the remaining dates work for me]
+* * [US 01.04.02 If I win a multiple campsite lottery, I want to choose which campsite to reserve and which dates I want]
+* * [US 01.04.01 If I win the lottery, I want to see available dates that I can reserve the campsite for]
+* * [US 01.03.02 Receive a notification when I lose the campsite lottery]
+
+Yash 
+* Work with Image Gallery (Planning, discussion, research)
+* Find out more about the map requirements that we plan to implement
+* Work on Owner screens using Anahita's admin screens as base (& see UI Mockups)
+* Find out what their new user stories are
+* Any additional demo changes pertaining to their specific parts (see TA notes)
+* Their issues for Project Part 4
+* * [US 03.08.01 Review notification logs]
+* * [US 02.12.01 Message reserving entrant]
+* * [US 02.10.02 View sent notifications]
+* * [US 02.10.01 Notify waitlist entrants]
+* * [US 02.05.01 Automatic winner draw]
+* * [US 02.04.02 Multi-campsite lottery]
+* * [US 01.07.02 Receive confirmation of my campsite cancellation by notification or downloadable CSV]
+* * [US 01.07.01 Cancel my campsite reservation]
+* * [US 01.04.02 If I win a multiple campsite lottery, I want to choose which campsite to reserve and which dates I want]
+
+Krish 
+* Work with Messaging/Notifications (Planning, discussion, research)
+* Add documentation to test cases
+* Find out what their new user stories are
+* Any additional demo changes pertaining to their specific parts (see TA notes)
+* Their issues for Project Part 4
+* * [US 01.07.02 Receive confirmation of my campsite cancellation by notification or downloadable CSV]
+* * [US 01.07.01 Cancel my campsite reservation]
+* * [US 01.05.02 Receive reservation by notification or downloadable CSV]
+* * [US 01.04.03 If I win the lottery, I want to decline a reservation if I changed my mind or if none of the remaining dates work for me]
+* * [US 01.03.01 Receive a notification when I win the campsite lottery]
+
+### Sprint Review:
+Completed Work:
+* Discussion of what needs to be updated
+* Discussion and separation of new user stories
+* Discussion of potential demo
+* Dates with registration and booking (conflict due to time type) bug fixed
+* Updates to Product Backlog
+
+To be done: 
+* General:
+* * Keep working on Project Part 4
+* * General cleanup & making things look nice (really need a nice looking UI, from TA's advice)
+* * See above tasks for individuals (Camera, QR, Messaging/Notifications)
+* * Calendar (look at 15 from UI Mockups) & Confirmation page
+* * Map implementation (find whatever is easiest for our needs)
+* * References & LLM doc in .gitignore and just push to dev for a citation rather than a PR
+* * Check LLM reference if it's correct, and update the code rather than LLM if it's incorrect
+* * Demo and feedback changes
+* * UML Wiki page
+* * UI Mockups and Storyboard updates
+* * Add User Stories to every test case and file it pertains to
+* Bugs to be aware of:
+* * Phone number update (confirm with Riley about this)
+* * Profile updates messages (gives 2 rather than 1) --> Maybe try to use a popup box
+
+### Sprint Retrospective:
+What went well:
+* Small changes to the github
+* Clear communication
+* Idea of what we want to have completed, what is planned, etc
+
+What could improve: 
+* Group Discussion:
+* * Keep PRs really small (even if it's bug fixes)
+* * We need more meaningful comments in our test and code files
+* * Need consistent LLM and referencing comment style (What we decided on is "See [#] in LLM.md")
+* * Need consistent comment style
+* * Make the app look pretty for Project Part 4
+* * Entrants should be able to also view their waitlist (whoever is in charge of waitlist should implement this)
+* * For reservations, owners should be able to see all the details about the user
+
+### Action Items & Next Steps:
+* Code Work:
+* * Continue working on Project Part 4
+* * 2 people per group (messaging/notifications, image gallery, camera & qr code)
+* * * #1 Priority: Image Gallery - Eliza & Yash
+* * * #2 Priority: Camera & QR Code - Anahita & Riley
+* * * #3 Priority: Messaging/Notifications - Akshat & Krish
+* General Considerations:
+* * Update UML & product backlog as you go on
+* * Working with 'dev' branches, and pushing to main only before the project deadline
+* * Push onto dev itself for LLM references
+* * This week is the last lab meeting with TA (i.e., chance to talk in person)
+* * Everybody debug, refactoring, & fix UI
+* * Pretend this is due Friday 5pm, so try to get things done
+* * Our understanding of waitlist is that it's lottery overflow --> Whoever is working on this, discuss with Riley because he had a clearer idea of it
 * Final Demo:
 * * Prepare for final demo
 * * Reminder that demo is in front of everyone (including Hindle, potentially Hazel)
