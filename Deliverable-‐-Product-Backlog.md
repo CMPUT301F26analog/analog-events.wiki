@@ -596,4 +596,13 @@ The full split of who's working on what is on the [Project board](https://github
 - **Reservations and the winner draw** (Akshat with others), US 02.05.01, 01.04.01 to 01.04.03, 02.06.01 and 02.07.01 to 02.07.03
 - **Fixing the TA's demo feedback**, connecting the Partly stories above to the UI
 
-The 6 new stories (US 01.08.02, 01.13.02, 01.14.01, 02.04.08, 03.09.01, 03.10.01) were added to the tables above, and who's doing each one is on the project board.
+The 6 new stories were added to the tables above. Who's taking them (from our Sprint Meetings page):
+
+- **US 01.08.02** profile image, Eliza (it can reuse the campsite photo code)
+- **US 01.13.02** post a review, Eliza
+- **US 01.14.01** message the campsite owner, Krish, Akshat or Riley (still deciding)
+- **US 02.04.08** lottery with other campsite owners, Yash
+- **US 03.09.01** remove ratings, Anahita, Riley, Krish or Eliza (still deciding)
+- **US 03.10.01** remove reviews, Anahita, Riley, Krish or Eliza (still deciding)
+
+Final assignees will be on the project board once each one has an issue.
