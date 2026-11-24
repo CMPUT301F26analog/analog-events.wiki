@@ -824,6 +824,7 @@ Eliza
 * Find out what their new user stories are
 * Any additional demo changes pertaining to their specific parts (see TA notes)
 * Their issues for Project Part 4
+* * [US 02.05.01 Automatic winner draw]
 * * [US 02.04.02 Multi-campsite lottery]
 * * [US 01.13.01 Give a rating for a campsite]
 * * [US 01.12.01 View campsite details by scanning the promotional QR code]
@@ -842,12 +843,12 @@ Anahita
 * * [US 03.12.01 Review owner message logs]
 * * [US 03.07.01 Remove violating owners]
 * * [US 03.06.01 Browse uploaded images]
+* * [US 03.03.01 Remove images]
 * * [US 02.12.01 Message reserving entrant]
 * * [US 02.10.01 Notify waitlist entrants]
 * * [US 02.08.01 Reject reservation]
 * * [US 02.06.01 View booked dates]
 * * [US 02.02.01 Generate QR code]
-* * [US 03.03.01 Remove images]
 * * [US 01.12.01 View campsite details by scanning the promotional QR code]
 * * [US 01.05.02 Receive reservation by notification or downloadable CSV]
 * * [US 01.03.01 Receive a notification when I win the campsite lottery]
@@ -860,11 +861,11 @@ Riley
 * Their issues for Project Part 4
 * * [US 03.07.01 Remove violating owners]
 * * [US 03.06.01 Browse uploaded images]
+* * [US 03.03.01 Remove images]
 * * [US 02.12.01 Message reserving entrant]
 * * [US 02.10.01 Notify waitlist entrants]
 * * [US 02.05.01 Automatic winner draw]
 * * [US 02.02.01 Generate QR code]
-* * [US 03.03.01 Remove images]
 * * [US 01.12.01 View campsite details by scanning the promotional QR code]
 * * [US 01.05.02 Receive reservation by notification or downloadable CSV]
 * * [US 01.04.02 If I win a multiple campsite lottery, I want to choose which campsite to reserve and which dates I want]
@@ -876,6 +877,7 @@ Akshat
 * Find out what their new user stories are
 * Any additional demo changes pertaining to their specific parts (see TA notes)
 * Their issues for Project Part 4
+* * [US 02.08.01 Reject reservation]
 * * [US 02.07.03 View cancelled reservations]
 * * [US 02.07.02 View past reservations]
 * * [US 02.07.01 View active reservations]
@@ -894,6 +896,7 @@ Yash
 * Find out what their new user stories are
 * Any additional demo changes pertaining to their specific parts (see TA notes)
 * Their issues for Project Part 4
+* * [US 02.01.02 Provide campsite details] --> Just the map location and image has to be updated, rest is completed
 * * [US 03.08.01 Review notification logs]
 * * [US 02.12.01 Message reserving entrant]
 * * [US 02.10.02 View sent notifications]
@@ -910,6 +913,7 @@ Krish
 * Find out what their new user stories are
 * Any additional demo changes pertaining to their specific parts (see TA notes)
 * Their issues for Project Part 4
+* * [US 01.13.01 Give a rating for a campsite]
 * * [US 01.07.02 Receive confirmation of my campsite cancellation by notification or downloadable CSV]
 * * [US 01.07.01 Cancel my campsite reservation]
 * * [US 01.05.02 Receive reservation by notification or downloadable CSV]
@@ -980,3 +984,11 @@ What could improve:
 * * Consider that we're the product team, and we want to do an elevator pitch (Hindle mentioned that each demo is likely going to be 3 minutes)
 * * Rehearse prior to the demo (2-3 times)
 * * Should pick 2-3 screens/stories we're confident in/like, and focus on that (due to limited time & capturing people's attention)
+
+UPDATES:
+* US 01.08.02 As an entrant, I want to add, update, or remove my profile image - Eliza, Yash, Anahita, or Riley
+* US 01.13.02 As an entrant, I want to post a review for a campsite. - Eliza (Volunteered)
+* US 01.14.01 As an entrant, I want to message the campsite owner for a reservation that I have. - Krish, Akshat, or Riley
+* US 02.04.08 As a campsite owner, I want be able to list multiple campsites with other campsite owners in a lottery for a certain period. - Yash (Volunteered)
+* US 03.09.01 As an admin, I want to remove campsite ratings that violate app policy. - Anahita, Riley, Krish, or Eliza
+* US 03.10.01 As an admin, I want to remove campsite reviews that violate app policy. - Anahita, Riley, Krish, or Eliza
