@@ -833,6 +833,10 @@ Eliza
 * * [US 01.04.02 If I win a multiple campsite lottery, I want to choose which campsite to reserve and which dates I want]
 * * [US 01.04.01 If I win the lottery, I want to see available dates that I can reserve the campsite for]
 * * [US 01.03.01 Receive a notification when I win the campsite lottery]
+* * [US 01.08.02 As an entrant, I want to add, update, or remove my profile image]
+* * [US 01.13.02 As an entrant, I want to post a review for a campsite.]
+* * [US 03.09.01 As an admin, I want to remove campsite ratings that violate app policy.]
+* * [US 03.10.01 As an admin, I want to remove campsite reviews that violate app policy.]
 
 Anahita 
 * Working with Camera/QR Code (Planning, discussion, research)
@@ -852,6 +856,8 @@ Anahita
 * * [US 01.12.01 View campsite details by scanning the promotional QR code]
 * * [US 01.05.02 Receive reservation by notification or downloadable CSV]
 * * [US 01.03.01 Receive a notification when I win the campsite lottery]
+* * [US 03.09.01 As an admin, I want to remove campsite ratings that violate app policy.]
+* * [US 03.10.01 As an admin, I want to remove campsite reviews that violate app policy.]
 
 Riley 
 * Working with Camera/QR Code (Planning, discussion, research)
@@ -870,6 +876,9 @@ Riley
 * * [US 01.05.02 Receive reservation by notification or downloadable CSV]
 * * [US 01.04.02 If I win a multiple campsite lottery, I want to choose which campsite to reserve and which dates I want]
 * * [US 01.03.02 Receive a notification when I lose the campsite lottery]
+* * [US 01.14.01 As an entrant, I want to message the campsite owner for a reservation that I have.]
+* * [US 03.09.01 As an admin, I want to remove campsite ratings that violate app policy.]
+* * [US 03.10.01 As an admin, I want to remove campsite reviews that violate app policy.]
 
 Akshat 
 * Work with Messaging/Notifications (Planning, discussion, research)
@@ -888,6 +897,7 @@ Akshat
 * * [US 01.04.02 If I win a multiple campsite lottery, I want to choose which campsite to reserve and which dates I want]
 * * [US 01.04.01 If I win the lottery, I want to see available dates that I can reserve the campsite for]
 * * [US 01.03.02 Receive a notification when I lose the campsite lottery]
+* * [US 01.14.01 As an entrant, I want to message the campsite owner for a reservation that I have.]
 
 Yash 
 * Work with Image Gallery (Planning, discussion, research)
@@ -906,6 +916,7 @@ Yash
 * * [US 01.07.02 Receive confirmation of my campsite cancellation by notification or downloadable CSV]
 * * [US 01.07.01 Cancel my campsite reservation]
 * * [US 01.04.02 If I win a multiple campsite lottery, I want to choose which campsite to reserve and which dates I want]
+* * [US 02.04.08 As a campsite owner, I want be able to list multiple campsites with other campsite owners in a lottery for a certain period.]
 
 Krish 
 * Work with Messaging/Notifications (Planning, discussion, research)
@@ -919,6 +930,9 @@ Krish
 * * [US 01.05.02 Receive reservation by notification or downloadable CSV]
 * * [US 01.04.03 If I win the lottery, I want to decline a reservation if I changed my mind or if none of the remaining dates work for me]
 * * [US 01.03.01 Receive a notification when I win the campsite lottery]
+* * [US 01.14.01 As an entrant, I want to message the campsite owner for a reservation that I have.]
+* * [US 03.09.01 As an admin, I want to remove campsite ratings that violate app policy.]
+* * [US 03.10.01 As an admin, I want to remove campsite reviews that violate app policy.]
 
 ### Sprint Review:
 Completed Work:
@@ -984,11 +998,3 @@ What could improve:
 * * Consider that we're the product team, and we want to do an elevator pitch (Hindle mentioned that each demo is likely going to be 3 minutes)
 * * Rehearse prior to the demo (2-3 times)
 * * Should pick 2-3 screens/stories we're confident in/like, and focus on that (due to limited time & capturing people's attention)
-
-UPDATES:
-* US 01.08.02 As an entrant, I want to add, update, or remove my profile image - Eliza, Yash, Anahita, or Riley
-* US 01.13.02 As an entrant, I want to post a review for a campsite. - Eliza (Volunteered)
-* US 01.14.01 As an entrant, I want to message the campsite owner for a reservation that I have. - Krish, Akshat, or Riley
-* US 02.04.08 As a campsite owner, I want be able to list multiple campsites with other campsite owners in a lottery for a certain period. - Yash (Volunteered)
-* US 03.09.01 As an admin, I want to remove campsite ratings that violate app policy. - Anahita, Riley, Krish, or Eliza
-* US 03.10.01 As an admin, I want to remove campsite reviews that violate app policy. - Anahita, Riley, Krish, or Eliza
