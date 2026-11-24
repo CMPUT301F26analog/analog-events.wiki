@@ -4,32 +4,32 @@ This page holds BirchBark's class diagram. The **full Part 3 diagram** is linked
 
 **How to read the diagrams**
 
-|Notation|Meaning|
-|-|-|
-|`<<data>>`|Kotlin `data class`: plain data saved to and loaded from Firestore|
-|`<<object>>`|Kotlin `object`: one shared instance holding pure logic (no Firestore), unit tested|
-|`<<enumeration>>`|Kotlin `enum class`|
-|`<<interface>>`|Kotlin `interface`|
-|`<<repository>>`|The only kind of class that talks to Firestore. Calls are asynchronous and report back through callbacks|
-|`A --> B`|A uses or holds a reference to B|
-|`A ..|> B`|
-|`"1" --> "0..\\\*"`|Multiplicity: one A is linked to zero or more B|
+| Notation | Meaning |
+|---|---|
+| `<<data>>` | Kotlin `data class`: plain data saved to and loaded from Firestore |
+| `<<object>>` | Kotlin `object`: one shared instance holding pure logic (no Firestore), unit tested |
+| `<<enumeration>>` | Kotlin `enum class` |
+| `<<interface>>` | Kotlin `interface` |
+| `<<repository>>` | The only kind of class that talks to Firestore. Calls are asynchronous and report back through callbacks |
+| `A --> B` | A uses or holds a reference to B |
+| `A ..|> B` | A implements interface B |
+| `"1" --> "0..*"` | Multiplicity: one A is linked to zero or more B |
 
 All dates are stored as epoch milliseconds (`Long`). Users are identified by their device's Firebase Installation ID (FID).
 
-\---
+---
 
 ## Full diagram (Project Part 3)
 
 The complete diagram, including every screen, as of Project Part 3. Open it in a new tab and zoom in.
 
-[**BirchBark\_UML.png**](https://github.com/CMPUT301F26analog/analog-events/blob/dev/doc/BirchBark_UML.png)
+[**BirchBark_UML.png**](https://github.com/CMPUT301F26analog/analog-events/blob/dev/doc/BirchBark_UML.png)
 
 The diagrams below cover the model classes in more detail and include the Project Part 4 additions (winner draw, reservations, booked dates, notifications).
 
-\---
+---
 
-## 1\. Lotteries and waitlists
+## 1. Lotteries and waitlists
 
 **User stories:** US 01.01.06, 01.02.01, 01.02.02, 02.04.01, 02.04.03 to 02.04.07, 02.09.01
 
@@ -42,7 +42,7 @@ classDiagram
     class Lottery {
         <<data>>
         +id: String
-        +campsiteIds: List\\\~String\\\~
+        +campsiteIds: List~String~
         +ownerId: String
         +registrationStart: Long
         +registrationEnd: Long
@@ -83,7 +83,7 @@ classDiagram
 
     class CurrentLottery {
         <<object>>
-        +pick(lotteries: List\\\~Lottery\\\~) Lottery?
+        +pick(lotteries: List~Lottery~) Lottery?
     }
 
     class LotteryRule {
@@ -106,7 +106,7 @@ classDiagram
 
     class LotteryValidator {
         <<object>>
-        +validate(lottery: Lottery) List\\\~String\\\~
+        +validate(lottery: Lottery) List~String~
     }
 
     class LotteryRepository {
@@ -144,14 +144,14 @@ classDiagram
     CurrentLottery --> Lottery
     LotteryRepository --> LotteryValidator : validates before saving
     LotteryRepository --> EditPermission : refuses edits after draw
-    LotteryRepository "1" --> "0..\\\*" Lottery : saves / loads
+    LotteryRepository "1" --> "0..*" Lottery : saves / loads
     WaitlistRepository --> RegistrationChecker
     WaitlistRepository --> WaitlistChecker
 ```
 
-\---
+---
 
-## 2\. Winner draw and reservations (Project Part 4)
+## 2. Winner draw and reservations (Project Part 4)
 
 **User stories:** US 01.04.01, 01.04.03, 01.06.01, 01.06.02, 02.05.01, 02.06.01, 02.07.01 to 02.07.03, 02.08.01, 02.11.01
 
@@ -196,9 +196,9 @@ classDiagram
 
     class LotteryDraw {
         <<object>>
-        +drawWinners(entrantIds: List\\\~String\\\~, numWinners: Int, random: Random) List\\\~String\\\~
+        +drawWinners(entrantIds: List~String~, numWinners: Int, random: Random) List~String~
         +buildReservationId(lotteryId: String, entrantId: String) String
-        +buildReservations(lottery: Lottery, winnerIds: List\\\~String\\\~, now: Long) List\\\~Reservation\\\~
+        +buildReservations(lottery: Lottery, winnerIds: List~String~, now: Long) List~Reservation~
     }
 
     class ReservationRepository {
@@ -214,16 +214,16 @@ classDiagram
         <<object>>
         +firstBookableDay(lottery: Lottery) LocalDate
         +lastBookableDay(lottery: Lottery) LocalDate
-        +bookedDays(bookings: List\\\~CampsiteBooking\\\~) Set\\\~LocalDate\\\~
-        +freeRanges(lottery: Lottery, bookings: List\\\~CampsiteBooking\\\~) List\\\~Pair\\\~
-        +label(ranges: List\\\~Pair\\\~) String
+        +bookedDays(bookings: List~CampsiteBooking~) Set~LocalDate~
+        +freeRanges(lottery: Lottery, bookings: List~CampsiteBooking~) List~Pair~
+        +label(ranges: List~Pair~) String
         +problemWith(lottery, bookings, firstDay: LocalDate, lastDay: LocalDate) String?
     }
 
     class BookedDates {
         <<object>>
-        +forCampsite(reservations: List\\\~Reservation\\\~, campsiteId: String) List\\\~Reservation\\\~
-        +label(booked: List\\\~Reservation\\\~) String
+        +forCampsite(reservations: List~Reservation~, campsiteId: String) List~Reservation~
+        +label(booked: List~Reservation~) String
     }
 
     class OwnerReservationTab {
@@ -236,7 +236,7 @@ classDiagram
     class OwnerReservationTabs {
         <<object>>
         +tabOf(reservation: Reservation, now: Long) OwnerReservationTab
-        +forTab(reservations: List\\\~Reservation\\\~, tab: OwnerReservationTab, now: Long) List\\\~Reservation\\\~
+        +forTab(reservations: List~Reservation~, tab: OwnerReservationTab, now: Long) List~Reservation~
     }
 
     class Lottery {
@@ -249,7 +249,7 @@ classDiagram
     LotteryDraw --> Lottery
     LotteryDraw --> Reservation : builds
     ReservationRepository --> LotteryDraw : runs the draw
-    ReservationRepository "1" --> "0..\\\*" Reservation : saves / loads
+    ReservationRepository "1" --> "0..*" Reservation : saves / loads
     AvailableDates --> Lottery : booking period
     AvailableDates --> CampsiteBooking : days taken
     BookedDates --> Reservation
@@ -257,9 +257,9 @@ classDiagram
     OwnerReservationTabs --> OwnerReservationTab : returns
 ```
 
-\---
+---
 
-## 3\. Notifications (Project Part 4)
+## 3. Notifications (Project Part 4)
 
 **User stories:** US 01.03.01, 01.03.02, 01.05.01, 01.07.02, 01.10.01, 02.10.01, 02.10.02, 02.12.01, 03.08.01, 03.12.01
 
@@ -284,26 +284,26 @@ classDiagram
 
     class NotificationType {
         <<enumeration>>
-        LOTTERY\\\_WON
-        LOTTERY\\\_LOST
-        WAITLIST\\\_MESSAGE
-        RESERVATION\\\_CONFIRMED
-        RESERVATION\\\_CANCELLED
-        OWNER\\\_MESSAGE
+        LOTTERY_WON
+        LOTTERY_LOST
+        WAITLIST_MESSAGE
+        RESERVATION_CONFIRMED
+        RESERVATION_CANCELLED
+        OWNER_MESSAGE
     }
 
     class DrawNotifications {
         <<object>>
         +buildId(lotteryId: String, entrantId: String) String
-        +build(lottery: Lottery, entrantIds: List\\\~String\\\~, winnerIds: List\\\~String\\\~, optedOut: Set\\\~String\\\~, now: Long) List\\\~AppNotification\\\~
+        +build(lottery: Lottery, entrantIds: List~String~, winnerIds: List~String~, optedOut: Set~String~, now: Long) List~AppNotification~
     }
 
     class NotificationRepository {
         <<repository>>
         +isEnabled(fid: String, onResult, onFailure)
         +setEnabled(fid: String, enabled: Boolean, onSuccess, onFailure)
-        +getOptedOut(fids: List\\\~String\\\~, onResult, onFailure)
-        +send(notifications: List\\\~AppNotification\\\~, onResult, onFailure)
+        +getOptedOut(fids: List~String~, onResult, onFailure)
+        +send(notifications: List~AppNotification~, onResult, onFailure)
         +getInbox(recipientId: String, onResult, onFailure)
         +getSentBy(senderId: String, onResult, onFailure)
         +getAll(onResult, onFailure)
@@ -317,12 +317,12 @@ classDiagram
     AppNotification --> NotificationType
     DrawNotifications --> Lottery : sender is the owner
     DrawNotifications --> AppNotification : builds
-    NotificationRepository "1" --> "0..\\\*" AppNotification : sends / loads
+    NotificationRepository "1" --> "0..*" AppNotification : sends / loads
 ```
 
-\---
+---
 
-## 4\. Campsites and users
+## 4. Campsites and users
 
 **User stories:** US 01.01.01 to 01.01.05, 01.07.03, 01.08.01, 01.09.01, 02.01.01 to 02.01.04, 02.03.01, 03.01.01, 03.02.01, 03.04.01, 03.05.01, 03.11.01
 
@@ -343,7 +343,7 @@ classDiagram
         +latitude: Double?
         +longitude: Double?
         +imageUrl: String?
-        +tags: List\\\~String\\\~
+        +tags: List~String~
         +price: Double?
         +rules: String
         +cancellationPolicy: String
@@ -370,7 +370,7 @@ classDiagram
 
     class CampsiteValidator {
         <<object>>
-        +validate(campsite: Campsite) List\\\~String\\\~
+        +validate(campsite: Campsite) List~String~
     }
 
     class CampsiteRepository {
@@ -395,7 +395,7 @@ classDiagram
 
     class CampsiteFilter {
         <<object>>
-        +apply(campsites, filters, lotteries) List\\\~Campsite\\\~
+        +apply(campsites, filters, lotteries) List~Campsite~
         +matches(campsite, filters, lotteries) Boolean
     }
 
@@ -407,14 +407,14 @@ classDiagram
         +email: String
         +phoneNumber: String
         +userName: String
-        +roles: List\\\~String\\\~
+        +roles: List~String~
         +authUid: String
         +registrationComplete: Boolean
     }
 
     class UserRepository {
         <<repository>>
-        +profiles: List\\\~UserProfile\\\~
+        +profiles: List~UserProfile~
         +validateProfile(profile: UserProfile) String?
         +registerProfile(...)
         +getProfile(...)
@@ -437,16 +437,16 @@ classDiagram
     MaxOccupancyRule ..|> CampsiteRule
     CampsiteValidator "1" --> "3" CampsiteRule : runs
     CampsiteRepository --> CampsiteValidator : validates before saving
-    CampsiteRepository "1" --> "0..\\\*" Campsite : saves / loads
+    CampsiteRepository "1" --> "0..*" Campsite : saves / loads
     CampsiteFilter --> EntrantFilters
     CampsiteFilter --> Campsite
-    UserProfile "1" --> "0..\\\*" Campsite : owns (ownerId)
+    UserProfile "1" --> "0..*" Campsite : owns (ownerId)
     Authenticator --> UserProfile : finds by device
-    UserRepository "1" --> "0..\\\*" UserProfile : saves / loads
+    UserRepository "1" --> "0..*" UserProfile : saves / loads
     ProfileDeletionCoordinator --> UserRepository
 ```
 
-\---
+---
 
 ## Keeping this page up to date
 
@@ -458,4 +458,3 @@ When you add or change a model class, update the diagram for its area in the sam
 4. Check the preview draws before saving. A typo makes GitHub show the raw text instead of the diagram.
 
 Diagrams written with help from Claude, see LLM.md.
-
