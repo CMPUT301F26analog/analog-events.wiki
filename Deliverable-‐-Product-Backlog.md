@@ -6,80 +6,90 @@
 
 **Halfway** shows which stories we're planning to have working by Project Part 3, the half-way checkpoint. Anything marked No is planned for Part 4, the final checkpoint.
 
+**Done** shows where each story is right now. Yes means it works in the app. Partly means the code is there but it isn't fully working or connected in the app yet. No means it hasn't been done yet. We'll update this column again before the final submission.
+
+Stories marked **(new)** were added by the course for the final project part.
+
 ## Entrant
 
-| ID | User Story | Points | Risk | Halfway |
-|---|---|---|---|---|
-| US 01.01.01 | As an entrant, I want to search for campsites. | 3 | High | Yes |
-| US 01.01.02 | As an entrant, I want to filter campsites by location, date, and number of guests. | 5 | Medium | Yes |
-| US 01.01.03 | As an entrant, I want to see a list of campsites based on my filters. | 2 | High | Yes |
-| US 01.01.04 | As an entrant, I want to see campsite summary information including name, location, maximum occupancy, and rating. | 1 | Medium | Yes |
-| US 01.01.05 | As an entrant, I want to see details of a campsite. | 2 | High | Yes |
-| US 01.01.06 | As an entrant, I want to join an active lottery from the campsite details screen. | 2 | High | Yes |
-| US 01.02.01 | As an entrant, I want to join the waiting list for a campsite lottery. | 3 | High | Yes |
-| US 01.02.02 | As an entrant, I want to leave the waiting list for a campsite lottery. | 2 | Medium | Yes |
-| US 01.03.01 | As an entrant, I want to receive a notification when I win the campsite lottery. | 5 | High | No |
-| US 01.03.02 | As an entrant, I want to receive a notification when I lose the campsite lottery. | 3 | Medium | No |
-| US 01.04.01 | As an entrant, if I win the lottery, I want to see available dates that I can reserve the campsite for. | 3 | High | No |
-| US 01.04.02 | As an entrant, if I win a multiple campsite lottery, I want to choose which campsite to reserve and which dates I want. | 8 | Medium | No |
-| US 01.04.03 | As an entrant, if I win the lottery, I want to decline a reservation if I changed my mind or if none of the remaining dates work for me. | 3 | Medium | No |
-| US 01.05.01 | As an entrant, I want to receive confirmation of my campsite reservation. | 2 | Medium | No |
-| US 01.05.02 | As an entrant, I want to receive reservation by notification or downloadable CSV. | 5 | Low | No |
-| US 01.06.01 | As an entrant, I want to view a list of my active reservations. | 2 | Medium | No |
-| US 01.06.02 | As an entrant, I want to view a list of my past reservations. | 2 | Low | No |
-| US 01.07.01 | As an entrant, I want to cancel my campsite reservation. | 3 | Medium | No |
-| US 01.07.02 | As an entrant, I want to receive confirmation of my campsite cancellation by notification or downloadable CSV. | 3 | Low | No |
-| US 01.07.03 | As an entrant, I want to update my personal information, such as name, email, and phone number, on my profile. | 2 | Medium | Yes |
-| US 01.08.01 | As an entrant, I want to delete my profile. | 3 | Medium | Yes |
-| US 01.09.01 | As an entrant, I want to be identified by my device, so that I do not have to use a username and password. | 3 | High | Yes |
-| US 01.10.01 | As an entrant, I want to opt out of receiving notifications. | 2 | Low | Yes |
-| US 01.11.01 | As an entrant, I want to see the app policy and guidelines. | 1 | Low | No |
-| US 01.12.01 | As an entrant, I want to view campsite details by scanning the promotional QR code. | 5 | Medium | No |
-| US 01.13.01 | As an entrant, I want to give a rating for a campsite. | 3 | Low | No |
+| ID | User Story | Points | Risk | Halfway | Done |
+|---|---|---|---|---|---|
+| US 01.01.01 | As an entrant, I want to search for campsites. | 3 | High | Yes | Yes |
+| US 01.01.02 | As an entrant, I want to filter campsites by location, date, and number of guests. | 5 | Medium | Yes | Partly |
+| US 01.01.03 | As an entrant, I want to see a list of campsites based on my filters. | 2 | High | Yes | Partly |
+| US 01.01.04 | As an entrant, I want to see campsite summary information including name, location, maximum occupancy, and rating. | 1 | Medium | Yes | Yes |
+| US 01.01.05 | As an entrant, I want to see details of a campsite. | 2 | High | Yes | Yes |
+| US 01.01.06 | As an entrant, I want to join an active lottery from the campsite details screen. | 2 | High | Yes | Partly |
+| US 01.02.01 | As an entrant, I want to join the waiting list for a campsite lottery. | 3 | High | Yes | Yes |
+| US 01.02.02 | As an entrant, I want to leave the waiting list for a campsite lottery. | 2 | Medium | Yes | Yes |
+| US 01.03.01 | As an entrant, I want to receive a notification when I win the campsite lottery. | 5 | High | No | No |
+| US 01.03.02 | As an entrant, I want to receive a notification when I lose the campsite lottery. | 3 | Medium | No | No |
+| US 01.04.01 | As an entrant, if I win the lottery, I want to see available dates that I can reserve the campsite for. | 3 | High | No | No |
+| US 01.04.02 | As an entrant, if I win a multiple campsite lottery, I want to choose which campsite to reserve and which dates I want. | 8 | Medium | No | No |
+| US 01.04.03 | As an entrant, if I win the lottery, I want to decline a reservation if I changed my mind or if none of the remaining dates work for me. | 3 | Medium | No | No |
+| US 01.05.01 | As an entrant, I want to receive confirmation of my campsite reservation. | 2 | Medium | No | No |
+| US 01.05.02 | As an entrant, I want to receive reservation by notification or downloadable CSV. | 5 | Low | No | No |
+| US 01.06.01 | As an entrant, I want to view a list of my active reservations. | 2 | Medium | No | Partly |
+| US 01.06.02 | As an entrant, I want to view a list of my past reservations. | 2 | Low | No | Partly |
+| US 01.07.01 | As an entrant, I want to cancel my campsite reservation. | 3 | Medium | No | No |
+| US 01.07.02 | As an entrant, I want to receive confirmation of my campsite cancellation by notification or downloadable CSV. | 3 | Low | No | No |
+| US 01.07.03 | As an entrant, I want to update my personal information, such as name, email, and phone number, on my profile. | 2 | Medium | Yes | Yes |
+| US 01.08.01 | As an entrant, I want to delete my profile. | 3 | Medium | Yes | Yes |
+| US 01.08.02 | As an entrant, I want to add, update, or remove my profile image. **(new)** | 3 | Medium | No | No |
+| US 01.09.01 | As an entrant, I want to be identified by my device, so that I do not have to use a username and password. | 3 | High | Yes | Yes |
+| US 01.10.01 | As an entrant, I want to opt out of receiving notifications. | 2 | Low | Yes | Partly |
+| US 01.11.01 | As an entrant, I want to see the app policy and guidelines. | 1 | Low | No | No |
+| US 01.12.01 | As an entrant, I want to view campsite details by scanning the promotional QR code. | 5 | Medium | No | No |
+| US 01.13.01 | As an entrant, I want to give a rating for a campsite. | 3 | Low | No | No |
+| US 01.13.02 | As an entrant, I want to post a review for a campsite. **(new)** | 3 | Low | No | No |
+| US 01.14.01 | As an entrant, I want to message the campsite owner for a reservation that I have. **(new)** | 5 | Low | No | No |
 
 ## Campsite Owner
 
-| ID | User Story | Points | Risk | Halfway |
-|---|---|---|---|---|
-| US 02.01.01 | As a campsite owner, I want to register my campsite with the app. | 3 | High | Yes |
-| US 02.01.02 | As a campsite owner, I want to provide campsite details including name, location, description (amenities), maximum occupancy, map location, optional image, and tags. | 5 | High | Yes |
-| US 02.01.03 | As a campsite owner, I want to update details about my campsite. | 2 | Low | Yes |
-| US 02.01.04 | As a campsite owner, I want to view details of my campsite. | 2 | Medium | Yes |
-| US 02.02.01 | As a campsite owner, I want the system to generate a unique QR code that links to the campsite details. | 3 | Medium | Yes |
-| US 02.03.01 | As a campsite owner, I want to view a list of my campsites. | 2 | Medium | Yes |
-| US 02.04.01 | As a campsite owner, I want to list my campsite in a lottery for a certain period. | 5 | High | Yes |
-| US 02.04.02 | As a campsite owner, I want be able to list multiple campsites in a lottery for a certain period. | 5 | Medium | No |
-| US 02.04.03 | As a campsite owner, I want to set a registration period. | 2 | Medium | Yes |
-| US 02.04.04 | As a campsite owner, I want to set a booking period. | 2 | Medium | Yes |
-| US 02.04.05 | As a campsite owner, I want to set the number of lottery winners. | 1 | Medium | Yes |
-| US 02.04.06 | As a campsite owner, I want to update my campsite lottery listing. | 3 | Low | Yes |
-| US 02.04.07 | As a campsite owner, I want to optionally set a capacity for my lottery waitlist. | 2 | Low | Yes |
-| US 02.05.01 | As a campsite owner, I want the system to automatically draw winners after the registration period ends. | 8 | High | No |
-| US 02.06.01 | As a campsite owner, I want to view the currently booked dates for my campsite. | 3 | Medium | No |
-| US 02.07.01 | As a campsite owner, I want to view a list of active reservations. | 2 | Low | No |
-| US 02.07.02 | As a campsite owner, I want to view a list of past reservations. | 2 | Low | No |
-| US 02.07.03 | As a campsite owner, I want to view a list of cancelled reservations. | 2 | Low | No |
-| US 02.08.01 | As a campsite owner, I want to reject a reservation. | 3 | Medium | No |
-| US 02.09.01 | As a campsite owner, I want to view a list of entrants who have joined the waitlist for my campsite lottery. | 2 | Low | Yes |
-| US 02.10.01 | As a campsite owner, I want to send notifications to entrants who have joined the waitlist for my campsite lottery. | 5 | Medium | No |
-| US 02.10.02 | As a campsite owner, I want to view a list of all notifications I have sent. | 2 | Low | No |
-| US 02.11.01 | As a campsite owner, I want entrants to confirm that they have read the campsite rules and policies before confirming their reservation. | 2 | Low | No |
-| US 02.12.01 | As a campsite owner, I want to message a user who is reserving my campsite. | 5 | Low | No |
+| ID | User Story | Points | Risk | Halfway | Done |
+|---|---|---|---|---|---|
+| US 02.01.01 | As a campsite owner, I want to register my campsite with the app. | 3 | High | Yes | Yes |
+| US 02.01.02 | As a campsite owner, I want to provide campsite details including name, location, description (amenities), maximum occupancy, map location, optional image, and tags. | 5 | High | Yes | Partly |
+| US 02.01.03 | As a campsite owner, I want to update details about my campsite. | 2 | Low | Yes | Yes |
+| US 02.01.04 | As a campsite owner, I want to view details of my campsite. | 2 | Medium | Yes | Yes |
+| US 02.02.01 | As a campsite owner, I want the system to generate a unique QR code that links to the campsite details. | 3 | Medium | Yes | No |
+| US 02.03.01 | As a campsite owner, I want to view a list of my campsites. | 2 | Medium | Yes | Yes |
+| US 02.04.01 | As a campsite owner, I want to list my campsite in a lottery for a certain period. | 5 | High | Yes | Yes |
+| US 02.04.02 | As a campsite owner, I want be able to list multiple campsites in a lottery for a certain period. | 5 | Medium | No | No |
+| US 02.04.03 | As a campsite owner, I want to set a registration period. | 2 | Medium | Yes | Yes |
+| US 02.04.04 | As a campsite owner, I want to set a booking period. | 2 | Medium | Yes | Yes |
+| US 02.04.05 | As a campsite owner, I want to set the number of lottery winners. | 1 | Medium | Yes | Yes |
+| US 02.04.06 | As a campsite owner, I want to update my campsite lottery listing. | 3 | Low | Yes | Yes |
+| US 02.04.07 | As a campsite owner, I want to optionally set a capacity for my lottery waitlist. | 2 | Low | Yes | Yes |
+| US 02.04.08 | As a campsite owner, I want be able to list multiple campsites with other campsite owners in a lottery for a certain period. **(new)** | 5 | Medium | No | No |
+| US 02.05.01 | As a campsite owner, I want the system to automatically draw winners after the registration period ends. | 8 | High | No | Partly |
+| US 02.06.01 | As a campsite owner, I want to view the currently booked dates for my campsite. | 3 | Medium | No | No |
+| US 02.07.01 | As a campsite owner, I want to view a list of active reservations. | 2 | Low | No | No |
+| US 02.07.02 | As a campsite owner, I want to view a list of past reservations. | 2 | Low | No | No |
+| US 02.07.03 | As a campsite owner, I want to view a list of cancelled reservations. | 2 | Low | No | No |
+| US 02.08.01 | As a campsite owner, I want to reject a reservation. | 3 | Medium | No | No |
+| US 02.09.01 | As a campsite owner, I want to view a list of entrants who have joined the waitlist for my campsite lottery. | 2 | Low | Yes | Yes |
+| US 02.10.01 | As a campsite owner, I want to send notifications to entrants who have joined the waitlist for my campsite lottery. | 5 | Medium | No | No |
+| US 02.10.02 | As a campsite owner, I want to view a list of all notifications I have sent. | 2 | Low | No | No |
+| US 02.11.01 | As a campsite owner, I want entrants to confirm that they have read the campsite rules and policies before confirming their reservation. | 2 | Low | No | Partly |
+| US 02.12.01 | As a campsite owner, I want to message a user who is reserving my campsite. | 5 | Low | No | No |
 
 ## Admin
 
-| ID | User Story | Points | Risk | Halfway |
-|---|---|---|---|---|
-| US 03.01.01 | As an admin, I want to remove registered campsites. | 3 | Medium | Yes |
-| US 03.02.01 | As an admin, I want to remove profiles. | 3 | Medium | Yes |
-| US 03.03.01 | As an admin, I want to remove images. | 3 | Medium | Yes |
-| US 03.04.01 | As an admin, I want to browse campsites. | 2 | Medium | Yes |
-| US 03.05.01 | As an admin, I want to browse profiles. | 2 | Medium | Yes |
-| US 03.06.01 | As an admin, I want to browse uploaded images so I can remove them if necessary. | 3 | Low | No |
-| US 03.07.01 | As an admin, I want to remove campsite owners that violate app policy. | 3 | Medium | No |
-| US 03.08.01 | As an admin, I want to review logs of all notifications. | 2 | Low | No |
-| US 03.11.01 | As an admin, I should be able to be a campsite owner and/or entrant with my admin profile. | 3 | High | No |
-| US 03.12.01 | As an admin, I want to review logs of all messages from campsite owners to entrants who reserved their campsite. | 2 | Low | No |
+| ID | User Story | Points | Risk | Halfway | Done |
+|---|---|---|---|---|---|
+| US 03.01.01 | As an admin, I want to remove registered campsites. | 3 | Medium | Yes | Yes |
+| US 03.02.01 | As an admin, I want to remove profiles. | 3 | Medium | Yes | Yes |
+| US 03.03.01 | As an admin, I want to remove images. | 3 | Medium | Yes | No |
+| US 03.04.01 | As an admin, I want to browse campsites. | 2 | Medium | Yes | Yes |
+| US 03.05.01 | As an admin, I want to browse profiles. | 2 | Medium | Yes | Yes |
+| US 03.06.01 | As an admin, I want to browse uploaded images so I can remove them if necessary. | 3 | Low | No | No |
+| US 03.07.01 | As an admin, I want to remove campsite owners that violate app policy. | 3 | Medium | No | No |
+| US 03.08.01 | As an admin, I want to review logs of all notifications. | 2 | Low | No | No |
+| US 03.09.01 | As an admin, I want to remove campsite ratings that violate app policy. **(new)** | 2 | Low | No | No |
+| US 03.10.01 | As an admin, I want to remove campsite reviews that violate app policy. **(new)** | 2 | Low | No | No |
+| US 03.11.01 | As an admin, I should be able to be a campsite owner and/or entrant with my admin profile. | 3 | High | No | Yes |
+| US 03.12.01 | As an admin, I want to review logs of all messages from campsite owners to entrants who reserved their campsite. | 2 | Low | No | No |
 
 ## Acceptance criteria
 
@@ -113,7 +123,8 @@ Each story is done when everything listed under it works.
 **US 01.01.05** See details of a campsite
 
 - The details screen shows the name, location, description, max occupancy, price, rating, rules, and cancellation policy
-- If the owner added a promo image, it shows up too
+- If the owner added photos, they show up too, with a big photo at the top and smaller ones to tap through
+- The campsite's map location shows on a map if the owner set one
 - Entrant can go back to the list from here
 
 **US 01.01.06** Join an active lottery from the campsite details screen
@@ -121,6 +132,7 @@ Each story is done when everything listed under it works.
 - The join lottery button only shows up while the lottery's registration period is open
 - Tapping it adds the entrant to that lottery's waiting list
 - After joining, the button changes so they know they're already in
+- If there's no open lottery, a message says why they can't join
 
 **US 01.02.01** Join the waiting list for a campsite lottery
 
@@ -210,6 +222,13 @@ Each story is done when everything listed under it works.
 - They have to confirm before it's deleted
 - The profile gets removed from Firebase and they're taken off any waiting lists
 
+**US 01.08.02** Add, update, or remove my profile image (new)
+
+- Entrant can pick a photo from their phone to use as their profile image
+- They can change it to a different photo or remove it
+- The image is saved with their profile in Firebase and shows on the profile screen
+- If there's no image, a default picture shows instead
+
 **US 01.09.01** Be identified by my device
 
 - The first time the app opens, a profile gets linked to the device, no username or password needed
@@ -238,6 +257,19 @@ Each story is done when everything listed under it works.
 - The rating gets saved in Firebase
 - The campsite's overall rating updates to include it
 
+**US 01.13.02** Post a review for a campsite (new)
+
+- Entrant can write a review for a campsite from its details screen
+- The review is saved in Firebase with their name and the date
+- Reviews show up on the campsite's details screen, newest first
+- Empty reviews can't be posted
+
+**US 01.14.01** Message the campsite owner for a reservation that I have (new)
+
+- Entrant can open a message screen from one of their reservations
+- The message only goes to the owner of that campsite
+- Messages are saved in Firebase so both sides can see them
+
 ### Campsite owner
 
 **US 02.01.01** Register campsite
@@ -248,13 +280,13 @@ Each story is done when everything listed under it works.
 
 **US 02.01.02** Provide campsite details
 
-- Form has fields for name, location, description, max occupancy, map location, image and tags
+- Form has fields for name, location, description, max occupancy, map location, images and tags
 - Name, location and max occupancy are required, and the owner gets an error if any are missing
-- Image is optional, so the campsite saves fine without one (image upload planned for Part 4)
-- Map location is picked on a map and saved as coordinates (planned for Part 4)
 - Owner can also add a price per night, rules and a cancellation policy, these are optional
-- Plan for Part 4, map pin will use OpenStreetMap (osmdroid) since it's free and doesn't need an API key or billing account like Google Maps
-- Plan for Part 4, images will be shrunk and saved straight in Firestore with the campsite instead of Firebase Storage, since Storage now needs a paid plan
+- Images are optional, so the campsite saves fine without any. Owners can add more than one photo, which make up the campsite's gallery
+- Map location is picked by tapping a spot on a map and saved as coordinates
+- The map uses OpenStreetMap (osmdroid), approved by our TA, since it's free and doesn't need an API key or billing account like Google Maps
+- Images are shrunk and saved straight in Firestore with the campsite instead of Firebase Storage, since Storage now needs a paid plan
 
 **US 02.01.03** Update campsite details
 
@@ -303,7 +335,7 @@ Each story is done when everything listed under it works.
 **US 02.04.04** Set booking period
 
 - Owner picks a start and end date for the booking period
-- The booking period has to start after the registration period ends
+- The booking period can start the day after the registration period ends, which is when the winners get drawn
 - Winners can only pick dates inside the booking period
 
 **US 02.04.05** Set number of winners
@@ -324,12 +356,19 @@ Each story is done when everything listed under it works.
 - Once the waitlist is full, entrants can't join and get a message saying it's full
 - The limit has to be a positive whole number if it's set
 
+**US 02.04.08** Lottery with other campsite owners (new)
+
+- Owner can add campsites from other owners to a lottery, as long as those owners agree
+- Every campsite in the lottery shows up for entrants who join
+- Each owner can still see and manage their own campsite's reservations from the lottery
+
 **US 02.05.01** Automatic winner draw
 
 - When the registration period ends, winners are picked at random from the waitlist
 - It picks the number of winners the owner set, or everyone if the waitlist is smaller
 - Who won and who didn't is saved in Firebase
-- The draw happens even if the owner doesn't open the app
+- The draw only ever runs once per lottery, even if more than one phone tries at the same time
+- Right now the draw runs when the owner opens the campsite after registration closes, since we don't have a server to run it on a timer
 
 **US 02.06.01** View booked dates
 
@@ -442,6 +481,18 @@ Each story is done when everything listed under it works.
 - Each one shows who sent it, who it went to, the message and the date
 - Newest ones show first
 
+**US 03.09.01** Remove campsite ratings that violate app policy (new)
+
+- Admin can see the ratings for a campsite and remove one
+- They have to confirm before it's removed
+- The campsite's overall rating updates without the removed one
+
+**US 03.10.01** Remove campsite reviews that violate app policy (new)
+
+- Admin can see the reviews for a campsite and remove one
+- They have to confirm before it's removed
+- The review doesn't show up on the campsite anymore
+
 **US 03.11.01** Admin as owner or entrant
 
 - An admin can register campsites and run lotteries like any owner
@@ -478,9 +529,11 @@ Things like filtering, leaving a waiting list, cancelling, and updating or delet
 
 QR scanning (US 01.12.01) is also medium, since entrants can still find a campsite by searching. It's 5 points though, because none of us have done QR scanning before.
 
+The profile image (US 01.08.02, new) is medium because it uses the same image saving as campsite photos, so if that breaks both break. The app still works without it though.
+
 **Low risk**
 
-Ratings, the policy page, past reservations, CSV downloads, and opting out of notifications. If these are missing it's only a small issue.
+Ratings, reviews (US 01.13.02, new), messaging the owner (US 01.14.01, new), the policy page, past reservations, CSV downloads, and opting out of notifications. If these are missing it's only a small issue. Messaging the owner is 5 points since it needs a message screen on both sides.
 
 ### Campsite owner
 
@@ -489,11 +542,13 @@ Ratings, the policy page, past reservations, CSV downloads, and opting out of no
 The entrant high risk stories can't work without these, since entrants need a campsite and a lottery to join. So they need to be done first too.
 - Registering a campsite and giving its details (US 02.01.01, 02.01.02)
 - Creating a lottery (US 02.04.01)
-- The automatic draw (US 02.05.01). It's 8 points because something has to run the draw even when nobody has the app open, and we haven't decided how yet.
+- The automatic draw (US 02.05.01). It's 8 points because something has to run the draw at the right time and make sure it only runs once.
 
 **Medium risk**
 
 The lottery settings (US 02.04.03, 02.04.04, 02.04.05) and viewing campsites (US 02.01.04, 02.03.01). Other stories rely on them, but they're small. QR codes (US 02.02.01), booked dates (US 02.06.01), rejecting a reservation (US 02.08.01), multi-campsite lotteries (US 02.04.02), and waitlist notifications (US 02.10.01) are medium because other features depend on them, but the main flow still works without them.
+
+Lotteries with other owners (US 02.04.08, new) is medium and 5 points, since it builds on multi-campsite lotteries and needs a way for owners to agree before their campsite gets added.
 
 **Low risk**
 
@@ -501,7 +556,7 @@ Reservation lists, editing details, waitlist capacity, rules confirmation, sent 
 
 ### Admin
 
-Admin stories sit on top of everything else, since they manage what entrants and owners create. Removing campsites, profiles, images and policy-violating owners (US 03.01.01, 03.02.01, 03.03.01, 03.07.01) is medium, since the app still works for entrants and owners without them, but bad content would stay up. Browsing campsites and profiles (US 03.04.01, 03.05.01) is also medium. Browsing images and reviewing logs (US 03.06.01, 03.08.01, 03.12.01) are low since they're read-only. Admin acting as owner or entrant (US 03.11.01) is high because it affects how we design user roles from the start, so we need to plan for it early even though it's built in Part 4.
+Admin stories sit on top of everything else, since they manage what entrants and owners create. Removing campsites, profiles, images and policy-violating owners (US 03.01.01, 03.02.01, 03.03.01, 03.07.01) is medium, since the app still works for entrants and owners without them, but bad content would stay up. Browsing campsites and profiles (US 03.04.01, 03.05.01) is also medium. Browsing images and reviewing logs (US 03.06.01, 03.08.01, 03.12.01) are low since they're read-only. Removing ratings and reviews (US 03.09.01, 03.10.01, new) are low because they only matter once ratings and reviews exist. Admin acting as owner or entrant (US 03.11.01) is high because it affects how we design user roles from the start, so we need to plan for it early even though it's built in Part 4.
 
 ## Halfway checkpoint reasoning
 
@@ -520,4 +575,25 @@ We finished 32 stories by the Part 3 checkpoint. That's different from the plan 
 - **Moved to Part 4:** US 02.02.01 (generate QR code) and US 03.03.01 (remove images). Remove images depends on image upload, which we already moved to Part 4 with US 02.01.02. QR generation needed more setup than we had time for once the lottery and waitlist flow took priority.
 - **Done early:** US 01.06.01 and US 01.06.02 (active and past reservation lists, PR #91) and US 02.11.01 (confirm rules before reserving, PR #92). The screens and tests are done. Connecting them to the app and Firebase depends on the reservation model (US 01.05.01), which is still Part 4. US 03.11.01 (admin as owner or entrant) is also done: admins can switch to owner or entrant from the role selection screen.
 
+At the demo our TA counted 24 of the 30 halfway stories as complete. These 7 were counted as incomplete because they weren't connected to the app's UI yet or were missing a part:
+- US 01.01.02 and 01.01.03 (filter screen not reachable from search)
+- US 01.01.06 (join button didn't show when the campsite had no open lottery)
+- US 01.06.01 and 01.06.02 (reservation lists not reachable yet)
+- US 01.10.01 (notification setting not reachable)
+- US 02.01.02 (map location and image still missing)
+
+These are marked Partly in the Done column above, and fixing them is part of our Part 4 plan.
+
 The Halfway column above still shows our original plan.
+
+## Part 4 plan
+
+The full split of who's working on what is on the [Project board](https://github.com/orgs/CMPUT301F26analog/projects/2) and in our Scrum #10 notes on the Sprint Meetings page. The main groups for Part 4 are:
+
+- **Image gallery** (Eliza and Yash), campsite photos for US 02.01.02 and the photo gallery on the campsite details screen, plus the map location
+- **Camera and QR code** (Anahita and Riley), US 02.02.01 and 01.12.01
+- **Messaging and notifications** (Akshat and Krish), the notification system used by US 01.03.01, 01.03.02, 02.10.01, 02.10.02 and 03.08.01
+- **Reservations and the winner draw** (Akshat with others), US 02.05.01, 01.04.01 to 01.04.03, 02.06.01 and 02.07.01 to 02.07.03
+- **Fixing the TA's demo feedback**, connecting the Partly stories above to the UI
+
+The 6 new stories (US 01.08.02, 01.13.02, 01.14.01, 02.04.08, 03.09.01, 03.10.01) were added to the tables above, and who's doing each one is on the project board.
