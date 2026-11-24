@@ -19,12 +19,12 @@ Stories marked **(new)** were added by the course for the final project part.
 | US 01.01.03 | As an entrant, I want to see a list of campsites based on my filters. | 2 | High | Yes | Partly |
 | US 01.01.04 | As an entrant, I want to see campsite summary information including name, location, maximum occupancy, and rating. | 1 | Medium | Yes | Yes |
 | US 01.01.05 | As an entrant, I want to see details of a campsite. | 2 | High | Yes | Yes |
-| US 01.01.06 | As an entrant, I want to join an active lottery from the campsite details screen. | 2 | High | Yes | Partly |
+| US 01.01.06 | As an entrant, I want to join an active lottery from the campsite details screen. | 2 | High | Yes | Yes |
 | US 01.02.01 | As an entrant, I want to join the waiting list for a campsite lottery. | 3 | High | Yes | Yes |
 | US 01.02.02 | As an entrant, I want to leave the waiting list for a campsite lottery. | 2 | Medium | Yes | Yes |
 | US 01.03.01 | As an entrant, I want to receive a notification when I win the campsite lottery. | 5 | High | No | No |
 | US 01.03.02 | As an entrant, I want to receive a notification when I lose the campsite lottery. | 3 | Medium | No | No |
-| US 01.04.01 | As an entrant, if I win the lottery, I want to see available dates that I can reserve the campsite for. | 3 | High | No | No |
+| US 01.04.01 | As an entrant, if I win the lottery, I want to see available dates that I can reserve the campsite for. | 3 | High | No | Partly |
 | US 01.04.02 | As an entrant, if I win a multiple campsite lottery, I want to choose which campsite to reserve and which dates I want. | 8 | Medium | No | No |
 | US 01.04.03 | As an entrant, if I win the lottery, I want to decline a reservation if I changed my mind or if none of the remaining dates work for me. | 3 | Medium | No | No |
 | US 01.05.01 | As an entrant, I want to receive confirmation of my campsite reservation. | 2 | Medium | No | No |
@@ -62,11 +62,11 @@ Stories marked **(new)** were added by the course for the final project part.
 | US 02.04.06 | As a campsite owner, I want to update my campsite lottery listing. | 3 | Low | Yes | Yes |
 | US 02.04.07 | As a campsite owner, I want to optionally set a capacity for my lottery waitlist. | 2 | Low | Yes | Yes |
 | US 02.04.08 | As a campsite owner, I want be able to list multiple campsites with other campsite owners in a lottery for a certain period. **(new)** | 5 | Medium | No | No |
-| US 02.05.01 | As a campsite owner, I want the system to automatically draw winners after the registration period ends. | 8 | High | No | Partly |
-| US 02.06.01 | As a campsite owner, I want to view the currently booked dates for my campsite. | 3 | Medium | No | No |
-| US 02.07.01 | As a campsite owner, I want to view a list of active reservations. | 2 | Low | No | No |
-| US 02.07.02 | As a campsite owner, I want to view a list of past reservations. | 2 | Low | No | No |
-| US 02.07.03 | As a campsite owner, I want to view a list of cancelled reservations. | 2 | Low | No | No |
+| US 02.05.01 | As a campsite owner, I want the system to automatically draw winners after the registration period ends. | 8 | High | No | Yes |
+| US 02.06.01 | As a campsite owner, I want to view the currently booked dates for my campsite. | 3 | Medium | No | Yes |
+| US 02.07.01 | As a campsite owner, I want to view a list of active reservations. | 2 | Low | No | Yes |
+| US 02.07.02 | As a campsite owner, I want to view a list of past reservations. | 2 | Low | No | Yes |
+| US 02.07.03 | As a campsite owner, I want to view a list of cancelled reservations. | 2 | Low | No | Yes |
 | US 02.08.01 | As a campsite owner, I want to reject a reservation. | 3 | Medium | No | No |
 | US 02.09.01 | As a campsite owner, I want to view a list of entrants who have joined the waitlist for my campsite lottery. | 2 | Low | Yes | Yes |
 | US 02.10.01 | As a campsite owner, I want to send notifications to entrants who have joined the waitlist for my campsite lottery. | 5 | Medium | No | No |
