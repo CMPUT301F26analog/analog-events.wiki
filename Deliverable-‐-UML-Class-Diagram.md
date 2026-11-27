@@ -1,6 +1,6 @@
 # UML Class Diagram
 
-This page holds BirchBark's class diagram. The **full Part 3 diagram** is linked first. Below it, the **model layer** is drawn as four smaller diagrams, one per area of the app, so each one is readable on screen. They are written in Mermaid, which GitHub draws from text, so they can be kept in sync with the code by editing this page.
+This page holds BirchBark's class diagram. The **full Part 3 diagram** is linked first. Below it, the **model layer** (as of Project Part 4) is drawn as six smaller diagrams, one per area of the app, so each one is readable on screen. They are written in Mermaid, which GitHub draws from text, so they can be kept in sync with the code by editing this page.
 
 **How to read the diagrams**
 
@@ -25,13 +25,13 @@ The complete diagram, including every screen, as of Project Part 3. Open it in a
 
 [**BirchBark_UML.png**](https://github.com/CMPUT301F26analog/analog-events/blob/dev/doc/BirchBark_UML.png)
 
-The diagrams below cover the model classes in more detail and include the Project Part 4 additions (winner draw, reservations, booked dates, notifications).
+The diagrams below cover the model classes in more detail and include the Project Part 4 additions: winner draw, reservations and campsite capacity, notifications, multi-owner lotteries, reviews and photos.
 
 ---
 
 ## 1. Lotteries and waitlists
 
-**User stories:** US 01.01.06, 01.02.01, 01.02.02, 02.04.01, 02.04.03 to 02.04.07, 02.09.01
+**User stories:** US 01.01.06, 01.02.01, 01.02.02, 02.04.01 to 02.04.07, 02.09.01
 
 A `Lottery` is checked by `LotteryValidator`, which runs every `LotteryRule` before `LotteryRepository` saves it. `LotteryStatusCalculator` decides whether registration is scheduled, open, closed or drawn. Entrants join and leave through `WaitlistRepository`; owners watch the waitlist through `OwnerWaitlistRepository`.
 
@@ -103,6 +103,9 @@ classDiagram
     class WaitlistCapacityRule {
         <<object>>
     }
+    class LotteryCampsitesRule {
+        <<object>>
+    }
 
     class LotteryValidator {
         <<object>>
@@ -135,7 +138,8 @@ classDiagram
     BookingPeriodRule ..|> LotteryRule
     NumWinnersRule ..|> LotteryRule
     WaitlistCapacityRule ..|> LotteryRule
-    LotteryValidator "1" --> "4" LotteryRule : runs
+    LotteryCampsitesRule ..|> LotteryRule
+    LotteryValidator "1" --> "5" LotteryRule : runs
     LotteryStatusCalculator --> LotteryStatus : returns
     LotteryStatusCalculator --> Lottery
     RegistrationChecker --> LotteryStatusCalculator
@@ -153,9 +157,9 @@ classDiagram
 
 ## 2. Winner draw and reservations (Project Part 4)
 
-**User stories:** US 01.04.01, 01.04.03, 01.06.01, 01.06.02, 02.05.01, 02.06.01, 02.07.01 to 02.07.03, 02.08.01, 02.11.01
+**User stories:** US 01.04.01 to 01.04.03, 01.05.01, 01.06.01, 01.06.02, 02.05.01, 02.06.01, 02.07.01 to 02.07.03, 02.08.01, 02.11.01
 
-When registration closes, `ReservationRepository.runDrawIfDue` reads the waitlist, uses `LotteryDraw` to pick winners and build one `PENDING` `Reservation` per winner, and saves them in the same Firestore transaction that marks the lottery `drawn`, so the draw can only ever happen once. When a winner accepts, `confirm` marks the reservation `CONFIRMED` and copies in their contact details so the owner can see who booked. Each confirmed stay is also kept as a `CampsiteBooking` (dates only, no personal data) that every user can read; `AvailableDates` uses those bookings to show winners which days are still free.
+When registration closes, `ReservationRepository.runDrawIfDue` reads the waitlist, uses `LotteryDraw` to pick winners and build one `PENDING` `Reservation` per winner, and saves them in the same Firestore transaction that marks the lottery `drawn`, so the draw can only ever happen once. A winner picks a campsite (if the lottery had several) and days, checked by `PickDatesForm` and `AvailableDates`. `confirm` then marks the reservation `CONFIRMED`, copies in their contact details so the owner can see who booked, and adds the reservation to one `CampsiteBooking` per night (`BookingNights`). A campground holds up to `Campsite.maxOccupancy` parties a night, so the transaction refuses a night that is already full. Bookings hold dates only, no personal data, so every user can read them. When an owner rejects a reservation, `reject` frees its spot on each night.
 
 ```mermaid
 classDiagram
@@ -192,6 +196,20 @@ classDiagram
         +campsiteId: String
         +startDate: Long
         +endDate: Long
+        +reservationIds: List~String~
+    }
+
+    class BookingNights {
+        <<object>>
+        +id(campsiteId: String, night: LocalDate) String
+        +nights(firstDay: LocalDate, lastDay: LocalDate) List~LocalDate~
+        +bookingsFor(campsiteId: String, firstDay: LocalDate, lastDay: LocalDate) List~CampsiteBooking~
+    }
+
+    class PickDatesForm {
+        <<object>>
+        +check(firstDayText, lastDayText, lottery, bookings, capacity: Int) Result
+        +parseDay(text: String) LocalDate?
     }
 
     class LotteryDraw {
@@ -206,7 +224,10 @@ classDiagram
         +runDrawIfDue(lottery: Lottery, now: Long, onResult, onFailure)
         +getReservationsForEntrant(entrantId: String, onResult, onFailure)
         +getReservationsForOwner(ownerId: String, onResult, onFailure)
-        +confirm(reservationId, name, email, phone, onSuccess, onFailure)
+        +confirm(reservation, campsiteId, startDate, endDate, name, email, phone, onSuccess, onFailure)
+        +decline(reservationId: String, onSuccess, onFailure)
+        +reject(reservation: Reservation, onSuccess, onFailure)
+        +getBookingsForCampsite(campsiteId: String, onResult, onFailure)
         +updateStatus(reservationId: String, status: ReservationStatus, onSuccess, onFailure)
     }
 
@@ -214,10 +235,10 @@ classDiagram
         <<object>>
         +firstBookableDay(lottery: Lottery) LocalDate
         +lastBookableDay(lottery: Lottery) LocalDate
-        +bookedDays(bookings: List~CampsiteBooking~) Set~LocalDate~
-        +freeRanges(lottery: Lottery, bookings: List~CampsiteBooking~) List~Pair~
+        +bookedDays(bookings: List~CampsiteBooking~, capacity: Int) Set~LocalDate~
+        +freeRanges(lottery: Lottery, bookings: List~CampsiteBooking~, capacity: Int) List~Pair~
         +label(ranges: List~Pair~) String
-        +problemWith(lottery, bookings, firstDay: LocalDate, lastDay: LocalDate) String?
+        +problemWith(lottery, bookings, firstDay: LocalDate, lastDay: LocalDate, capacity: Int) String?
     }
 
     class BookedDates {
@@ -237,6 +258,7 @@ classDiagram
         <<object>>
         +tabOf(reservation: Reservation, now: Long) OwnerReservationTab
         +forTab(reservations: List~Reservation~, tab: OwnerReservationTab, now: Long) List~Reservation~
+        +canReject(reservation: Reservation, now: Long) Boolean
     }
 
     class Lottery {
@@ -245,7 +267,10 @@ classDiagram
 
     Lottery "1" --> "0..numWinners" Reservation : draw creates
     Reservation --> ReservationStatus
-    Reservation "1" --> "0..1" CampsiteBooking : confirmed stay
+    Reservation "1" --> "0..*" CampsiteBooking : one per night of a confirmed stay
+    ReservationRepository --> BookingNights : nights to book / free
+    BookingNights --> CampsiteBooking : builds
+    PickDatesForm --> AvailableDates : checks the picked days
     LotteryDraw --> Lottery
     LotteryDraw --> Reservation : builds
     ReservationRepository --> LotteryDraw : runs the draw
@@ -261,9 +286,9 @@ classDiagram
 
 ## 3. Notifications (Project Part 4)
 
-**User stories:** US 01.03.01, 01.03.02, 01.05.01, 01.07.02, 01.10.01, 02.10.01, 02.10.02, 02.12.01, 03.08.01, 03.12.01
+**User stories:** US 01.03.01, 01.03.02, 01.05.01, 01.07.02, 01.10.01, 02.08.01, 02.10.01, 02.10.02, 02.12.01, 03.08.01, 03.12.01
 
-Notifications are in-app messages stored in a top-level `notifications` collection, one document per recipient. `NotificationRepository` is the only class that reads or writes them. Before sending, it checks each recipient's opt-out choice (`notificationPrefs/{fid}`, US 01.10.01) and skips anyone who turned notifications off. `DrawNotifications` builds the win and lose messages for a draw.
+Notifications are in-app messages stored in a top-level `notifications` collection, one document per recipient. `NotificationRepository` is the only class that reads or writes them. Before sending, it checks each recipient's opt-out choice (`notificationPrefs/{fid}`, US 01.10.01) and skips anyone who turned notifications off. `DrawNotifications` builds the win and lose messages for a draw, `RejectionNotice` builds the message an entrant gets when an owner rejects their reservation, and `NotificationLogs` prepares the admin's log of every notification sent.
 
 ```mermaid
 classDiagram
@@ -298,6 +323,24 @@ classDiagram
         +build(lottery: Lottery, entrantIds: List~String~, winnerIds: List~String~, optedOut: Set~String~, now: Long) List~AppNotification~
     }
 
+    class RejectionNotice {
+        <<object>>
+        +build(reservation: Reservation, campsiteName: String?, now: Long) AppNotification
+    }
+
+    class NotificationLogs {
+        <<object>>
+        +newestFirst(notifications: List~AppNotification~) List~AppNotification~
+        +nameFor(fid: String, names: Map) String
+        +typeLabel(type: NotificationType) String
+    }
+
+    class NotificationSettingsRepository {
+        <<repository>>
+        +loadPreference(uid: String, onSuccess, onFailure)
+        +savePreference(uid: String, enabled: Boolean, onSuccess, onFailure)
+    }
+
     class NotificationRepository {
         <<repository>>
         +isEnabled(fid: String, onResult, onFailure)
@@ -317,6 +360,8 @@ classDiagram
     AppNotification --> NotificationType
     DrawNotifications --> Lottery : sender is the owner
     DrawNotifications --> AppNotification : builds
+    RejectionNotice --> AppNotification : builds
+    NotificationLogs --> AppNotification : sorts / labels
     NotificationRepository "1" --> "0..*" AppNotification : sends / loads
 ```
 
@@ -324,9 +369,9 @@ classDiagram
 
 ## 4. Campsites and users
 
-**User stories:** US 01.01.01 to 01.01.05, 01.07.03, 01.08.01, 01.09.01, 02.01.01 to 02.01.04, 02.03.01, 03.01.01, 03.02.01, 03.04.01, 03.05.01, 03.11.01
+**User stories:** US 01.01.01 to 01.01.05, 01.07.03, 01.08.01, 01.09.01, 01.11.01, 02.01.01 to 02.01.04, 02.03.01, 03.01.01, 03.02.01, 03.04.01, 03.05.01, 03.11.01
 
-A `Campsite` is checked by `CampsiteValidator` (every `CampsiteRule`) before `CampsiteRepository` saves it. `CampsiteFilter` applies the entrant's search filters. Users are signed in by their device (`Authenticator`) and stored as a `UserProfile`, which can hold more than one role.
+A `Campsite` is checked by `CampsiteValidator` (every `CampsiteRule`) before `CampsiteRepository` saves it. `CampsiteFilter` applies the entrant's search filters. Users are signed in by their device (`Authenticator`) and stored as a `UserProfile`, which can hold more than one role. `AppPolicy` holds the app's policy text shown to entrants, as a list of `PolicySection`s.
 
 ```mermaid
 classDiagram
@@ -432,6 +477,17 @@ classDiagram
         +deleteProfile(...)
     }
 
+    class AppPolicy {
+        <<object>>
+        +sections: List~PolicySection~
+    }
+
+    class PolicySection {
+        <<data>>
+        +title: String
+        +body: String
+    }
+
     CampsiteNameRule ..|> CampsiteRule
     CampsiteLocationRule ..|> CampsiteRule
     MaxOccupancyRule ..|> CampsiteRule
@@ -444,6 +500,147 @@ classDiagram
     Authenticator --> UserProfile : finds by device
     UserRepository "1" --> "0..*" UserProfile : saves / loads
     ProfileDeletionCoordinator --> UserRepository
+    AppPolicy "1" --> "1..*" PolicySection
+```
+
+---
+
+## 5. Multi-owner lotteries (Project Part 4)
+
+**User stories:** US 02.04.02, 02.04.08
+
+A lottery can hold more than one campsite. An owner can add their own campsites on the lottery form, and invite another owner's campsite with a `LotteryInvite`. `InviteChecker` decides which campsites can still be invited. When the invited owner accepts, `LotteryInviteRepository` marks the invite `ACCEPTED` and adds the campsite to the lottery in one batch.
+
+```mermaid
+classDiagram
+    direction TB
+
+    class LotteryInvite {
+        <<data>>
+        +id: String
+        +lotteryId: String
+        +fromOwnerId: String
+        +toOwnerId: String
+        +campsiteId: String
+        +campsiteName: String
+        +registrationStart: Long
+        +registrationEnd: Long
+        +status: InviteStatus
+        +createdAt: Long
+    }
+
+    class InviteStatus {
+        <<enumeration>>
+        PENDING
+        ACCEPTED
+        DECLINED
+    }
+
+    class InviteChecker {
+        <<object>>
+        +canInvite(campsite: Campsite, lottery: Lottery) Boolean
+        +invitable(campsites: List~Campsite~, lottery: Lottery, search: String) List~Campsite~
+    }
+
+    class LotteryInviteRepository {
+        <<repository>>
+        +sendInvite(campsite: Campsite, lottery: Lottery, callback: DoneCallback)
+        +getPendingInvites(ownerId: String, callback: ListCallback)
+        +acceptInvite(invite: LotteryInvite, callback: DoneCallback)
+        +declineInvite(invite: LotteryInvite, callback: DoneCallback)
+    }
+
+    class Lottery {
+        <<data>>
+    }
+
+    class Campsite {
+        <<data>>
+    }
+
+    LotteryInvite --> InviteStatus
+    LotteryInvite --> Lottery : invites into
+    LotteryInvite --> Campsite : invited campsite
+    InviteChecker --> Lottery
+    InviteChecker --> Campsite
+    LotteryInviteRepository "1" --> "0..*" LotteryInvite : sends / loads
+    LotteryInviteRepository --> Lottery : adds campsite on accept
+    Lottery "1" --> "1..*" Campsite : campsiteIds
+```
+
+---
+
+## 6. Reviews and photos (Project Part 4)
+
+**User stories:** US 01.13.01, 01.13.02, 02.01.02, 02.01.03, 03.03.01, 03.06.01
+
+Entrants who have stayed at a campsite can rate and review it. `ReviewRepository` checks they had a confirmed stay that has ended, validates the review with `ReviewValidator`, and saves it in the same transaction that updates the campsite's rating totals (`ReviewCalculator`), so totals never drift. Campsite photos are stored as `CampsiteImage` documents through `ImageRepository`; owners add and remove their own, and admins can browse and delete any.
+
+```mermaid
+classDiagram
+    direction TB
+
+    class Review {
+        <<data>>
+        +campsiteId: String
+        +entrantId: String
+        +entrantName: String
+        +rating: Int?
+        +comment: String
+        +postedAt: Long
+    }
+
+    class ReviewValidator {
+        <<object>>
+        +validate(review: Review) List~String~
+    }
+
+    class ReviewCalculator {
+        <<object>>
+        +update(campsite: Campsite, oldRating: Int?, newRating: Int?) Campsite
+    }
+
+    class ReviewRepository {
+        <<repository>>
+        +getAllReviews(campsiteId: String, callback: LoadAllCallback)
+        +getReview(campsiteId: String, entrantId: String, callback: LoadCallback)
+        +saveReview(review: Review, callback: SaveCallback)
+        +checkCanReview(campsiteId: String, entrantId: String, callback: EligibilityCallback)
+        +getReviewsByEntrant(entrantId: String, callback: LoadUserReviewsCallback)
+    }
+
+    class CampsiteImage {
+        <<data>>
+        +id: String
+        +campsiteId: String
+        +ownerId: String
+        +data: String
+        +createdAt: Long
+    }
+
+    class ImageRepository {
+        <<repository>>
+        +addImage(image: CampsiteImage, callback: SaveCallback)
+        +getImagesForCampsite(campsiteId: String, callback: ListCallback)
+        +getAllImages(callback: ListCallback)
+        +deleteImage(imageId: String, callback: DeleteCallback)
+    }
+
+    class Campsite {
+        <<data>>
+    }
+
+    class ReservationRepository {
+        <<repository>>
+    }
+
+    Campsite "1" --> "0..*" Review : reviews subcollection
+    Campsite "1" --> "0..*" CampsiteImage : photos
+    ReviewRepository --> ReviewValidator : validates before saving
+    ReviewRepository --> ReviewCalculator : updates rating totals
+    ReviewRepository --> ReservationRepository : checks for a past stay
+    ReviewRepository "1" --> "0..*" Review : saves / loads
+    ImageRepository "1" --> "0..*" CampsiteImage : saves / loads / deletes
 ```
 
 ---
