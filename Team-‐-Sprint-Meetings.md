@@ -22,6 +22,10 @@ Meeting notes, task discussions, TA feedback, and progress updates will be docum
 
 [Scrum #10: Project Part 4 Discussion - 11/22/2026](https://github.com/CMPUT301F26analog/analog-events/wiki/Team-%E2%80%90-Sprint-Meetings#scrum-10-project-part-4-discussion---11222026)
 
+[Scrum #11: Project Part 4 Pre-Deadline Sync - 11/28/2026]()
+
+[Scrum #12: Project Part 4 Final Polish & Demo Prep - 11/29/2026]()
+
 ## Scrum #1: Project Part 2 Discussion - 10/17/2026
 ### The Week:
 
@@ -998,3 +1002,155 @@ What could improve:
 * * Consider that we're the product team, and we want to do an elevator pitch (Hindle mentioned that each demo is likely going to be 3 minutes)
 * * Rehearse prior to the demo (2-3 times)
 * * Should pick 2-3 screens/stories we're confident in/like, and focus on that (due to limited time & capturing people's attention)
+
+## Scrum #11: Project Part 4 Pre-Deadline Sync - 11/28/2026
+### The Week:
+
+Eliza 
+* Review Entrant UI screens and gather feedback for final polish
+* Check that everything is accessible through entrant
+* Any additional demo changes pertaining to their specific parts (see TA notes)
+
+Anahita 
+* Review Admin UI screens and gather feedback for final polish
+* Any additional demo changes pertaining to their specific parts (see TA notes)
+
+Riley 
+* PR reviews
+* Giving key updates on everyone's parts
+* Any additional demo changes pertaining to their specific parts (see TA notes)
+
+Akshat 
+* Update UML Wiki page
+* Check notifications and messaging flows
+* Any additional demo changes pertaining to their specific parts (see TA notes)
+
+Yash 
+* Work on Owner UI fixes
+* Any additional demo changes pertaining to their specific parts (see TA notes)
+
+Krish 
+* Get all his issues done (See Product Backlog)
+* Any additional demo changes pertaining to their specific parts (see TA notes)
+
+### Sprint Review:
+Completed Work:
+* Core implementations for Image Gallery, Camera/QR Code, and Messaging/Notifications
+* Review of Entrant UI screens (compiled comments/fixes for final polish)
+
+To be done: 
+* General:
+* * Fix entrant UIs with comments from last night
+* * Owner UI still needs fix too
+* * Check all user stories have been mentioned in the test and code files
+* * Check that everything is accessible through entrant
+* * AI/reference citations
+* * Everyone look if your file is mentioned in TA feedback and update it if needed
+* * UML still needs updates
+* * UI mockups as screenshots
+* * Scrum meetings update
+
+### Sprint Retrospective:
+What went well:
+* Pair-programming groups (Gallery, Camera/QR, Messaging) completed core features
+* Caught UI issues during Entrant screen review
+
+What could improve: 
+* Group Discussion:
+* * Keep PRs small for final bug fixes
+* * Make sure documentation (UML, mockups, citations) stays caught up with code changes
+* * Ensure consistent UI styling between Entrant and Owner screens
+
+### Action Items & Next Steps:
+* Code Work:
+* * Apply Entrant UI review comments
+* * Continue Owner UI fixes
+* * Audit code and test files for User Story comments and LLM citations
+* General Considerations:
+* * Keep pushing small fixes to `dev` before final merge to `main`
+* * Update UML, UI mockups, and Scrum notes
+* Final Demo:
+* * Pick 2-3 key screens/stories for the 3-minute demo
+
+---
+
+## Scrum #12: Project Part 4 Final Polish & Demo Prep - 11/29/2026
+### The Week:
+
+Eliza 
+* Fix entrant UIs with comments from last night
+* Check that everything is accessible through entrant
+* Check all user stories have been mentioned in the test and code files
+* AI/reference citations
+* Check entrant notifications (CSV, bringing you to message screen)
+
+Anahita 
+* Fix Admin UIs with comments from last night
+* Check that everything is accessible through admin
+* Checking through documentation
+* AI/reference citations
+* Any additional demo changes pertaining to their specific parts (see TA notes)
+
+Riley 
+* AI/reference citations
+* UI mockups as screenshots
+* Check that everything is accessible through owner
+* Keep reviewing PRs
+
+Akshat 
+* Everywhere where you type dates, use showPicker()
+* Help with messaging/notifications
+* UML still needs updates
+* AI/reference citations
+* Any additional demo changes pertaining to their specific parts (see TA notes)
+
+Yash 
+* Owner UI still needs fix too
+* Check that everything is accessible through owner
+* Help with messaging/notifications
+* AI/reference citations
+* Any additional demo changes pertaining to their specific parts (see TA notes)
+
+Krish 
+* AI/reference citations
+* Any additional demo changes pertaining to their specific parts (see TA notes)
+
+### Sprint Review:
+Completed Work:
+* Core features merged into `dev`
+
+To be done: 
+* General:
+* * APK documents folder, for phone connection
+* * Check all user stories have been mentioned in the test and code files
+* * AI/reference citations
+* * Everyone look if your file is mentioned here and update it if needed (TA feedback)
+* * UML still needs updates
+* * UI mockups as screenshots
+
+### Sprint Retrospective:
+What went well:
+* Identified remaining UI/UX mismatches (messaging layout, date pickers, notification routing) before final submission
+* Clear list of final polish tasks
+
+What could improve: 
+* Group Discussion:
+* * Catching UI discrepancies (like messaging screen differences and manual date inputs) earlier
+
+### Action Items & Next Steps:
+* Code Work:
+* * Finish Entrant and Owner UI fixes
+* * Update messaging UI to match Owner messaging mockups
+* * Fix notification routing so all items lead to messaging screen & verify notifications
+* * Locate and verify cancel/confirm CSV functionality
+* * Remove minimum rating restriction
+* * Replace date text inputs with `showPicker()`
+* General Considerations:
+* * Build APK in `documents` folder for phone connection testing
+* * Final sweep of TA feedback, User Story comments, and LLM citations (`See [#] in LLM.md`)
+* * Update UML, UI mockup screenshots, and Scrum meeting docs
+* * Merge `dev` into `main` once all checks pass
+* Final Demo:
+* * Rehearse 3-minute elevator pitch 2-3 times
+* * Focus on 2-3 confident screens/stories
+* * Ensure every team member participates during the demo
