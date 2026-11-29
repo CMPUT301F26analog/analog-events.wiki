@@ -22,9 +22,9 @@ Meeting notes, task discussions, TA feedback, and progress updates will be docum
 
 [Scrum #10: Project Part 4 Discussion - 11/22/2026](https://github.com/CMPUT301F26analog/analog-events/wiki/Team-%E2%80%90-Sprint-Meetings#scrum-10-project-part-4-discussion---11222026)
 
-[Scrum #11: Project Part 4 Pre-Deadline Sync - 11/28/2026]()
+[Scrum #11: Project Part 4 Pre-Deadline Sync - 11/28/2026](https://github.com/CMPUT301F26analog/analog-events/wiki/Team-%E2%80%90-Sprint-Meetings#scrum-11-project-part-4-pre-deadline-sync---11282026)
 
-[Scrum #12: Project Part 4 Final Polish & Demo Prep - 11/29/2026]()
+[Scrum #12: Project Part 4 Final Polish & Demo Prep - 11/29/2026](https://github.com/CMPUT301F26analog/analog-events/wiki/Team-%E2%80%90-Sprint-Meetings#scrum-12-project-part-4-final-polish--demo-prep---11292026)
 
 ## Scrum #1: Project Part 2 Discussion - 10/17/2026
 ### The Week:
